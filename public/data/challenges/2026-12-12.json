@@ -1,0 +1,135 @@
+[
+  {
+    "id": "flag-2026-12-12-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Ireland",
+    "imageUrl": "IE",
+    "options": [
+      "Italy",
+      "Ireland",
+      "Côte d'Ivoire",
+      "Belgium"
+    ],
+    "countryCode": "IE"
+  },
+  {
+    "id": "flag-2026-12-12-2",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Belgium",
+    "imageUrl": "BE",
+    "options": [
+      "Germany",
+      "Uganda",
+      "Chad",
+      "Belgium"
+    ],
+    "countryCode": "BE"
+  },
+  {
+    "id": "flag-2026-12-12-3",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Laos",
+    "imageUrl": "LA",
+    "options": [
+      "Cambodia",
+      "Laos",
+      "Thailand",
+      "North Korea"
+    ],
+    "countryCode": "LA"
+  },
+  {
+    "id": "capital-2026-12-12-1",
+    "type": "capital",
+    "question": "Where is the capital of Switzerland?",
+    "correctAnswer": "Bern",
+    "countryCode": "CH",
+    "imageUrl": "CH",
+    "mapCoordinates": {
+      "lat": 46.92,
+      "lng": 7.47
+    },
+    "options": []
+  },
+  {
+    "id": "capital-2026-12-12-2",
+    "type": "capital",
+    "question": "Where is the capital of Australia?",
+    "correctAnswer": "Canberra",
+    "countryCode": "AU",
+    "imageUrl": "AU",
+    "mapCoordinates": {
+      "lat": -35.27,
+      "lng": 149.13
+    },
+    "options": []
+  },
+  {
+    "id": "capital-2026-12-12-3",
+    "type": "capital",
+    "question": "Where is the capital of Moldova?",
+    "correctAnswer": "Chișinău",
+    "countryCode": "MD",
+    "imageUrl": "MD",
+    "mapCoordinates": {
+      "lat": 47.01,
+      "lng": 28.9
+    },
+    "options": []
+  },
+  {
+    "id": "map-2026-12-12-1",
+    "type": "map",
+    "question": "Which famous wildlife reserve is located at these coordinates, known for its Great Migration?",
+    "correctAnswer": "Maasai Mara National Reserve",
+    "countryCode": "KE",
+    "imageUrl": "KE",
+    "mapCoordinates": {
+      "lat": -1.6833,
+      "lng": 35.25
+    },
+    "options": []
+  },
+  {
+    "id": "map-2026-12-12-2",
+    "type": "map",
+    "question": "This ancient Mayan city, famous for El Castillo pyramid, is found at this location. What is its name?",
+    "correctAnswer": "Chichen Itza",
+    "countryCode": "MX",
+    "imageUrl": "MX",
+    "mapCoordinates": {
+      "lat": 20.6843,
+      "lng": -88.5678
+    },
+    "options": []
+  },
+  {
+    "id": "map-2026-12-12-3",
+    "type": "map",
+    "question": "Which iconic unfinished basilica by Antoni Gaudí is located at these coordinates in Barcelona?",
+    "correctAnswer": "Sagrada Familia",
+    "countryCode": "ES",
+    "imageUrl": "ES",
+    "mapCoordinates": {
+      "lat": 41.4036,
+      "lng": 2.1744
+    },
+    "options": []
+  },
+  {
+    "id": "map-2026-12-12-4",
+    "type": "map",
+    "question": "This massive hydroelectric dam, shared by two South American countries, is visible at these coordinates. What is it called?",
+    "correctAnswer": "Itaipu Dam",
+    "countryCode": "PY",
+    "imageUrl": "PY",
+    "mapCoordinates": {
+      "lat": -25.4389,
+      "lng": -54.605
+    },
+    "options": []
+  }
+]
