@@ -1,0 +1,135 @@
+[
+  {
+    "id": "20261213-01",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Nepal",
+    "imageUrl": "NP",
+    "options": [
+      "Nepal",
+      "Myanmar",
+      "Bangladesh",
+      "Bhutan"
+    ],
+    "countryCode": "NP"
+  },
+  {
+    "id": "20261213-02",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Netherlands",
+    "imageUrl": "NL",
+    "options": [
+      "Netherlands",
+      "France",
+      "Russia",
+      "Luxembourg"
+    ],
+    "countryCode": "NL"
+  },
+  {
+    "id": "20261213-03",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Norway",
+    "imageUrl": "NO",
+    "options": [
+      "Denmark",
+      "Sweden",
+      "Norway",
+      "Iceland"
+    ],
+    "countryCode": "NO"
+  },
+  {
+    "id": "20261213-04",
+    "type": "capital",
+    "question": "Where is the capital of Sri Lanka?",
+    "correctAnswer": "Colombo",
+    "countryCode": "LK",
+    "imageUrl": "LK",
+    "mapCoordinates": {
+      "lat": 6.89,
+      "lng": 79.9
+    },
+    "options": []
+  },
+  {
+    "id": "20261213-05",
+    "type": "capital",
+    "question": "Where is the capital of Czechia?",
+    "correctAnswer": "Prague",
+    "countryCode": "CZ",
+    "imageUrl": "CZ",
+    "mapCoordinates": {
+      "lat": 50.08,
+      "lng": 14.47
+    },
+    "options": []
+  },
+  {
+    "id": "20261213-06",
+    "type": "capital",
+    "question": "Where is the capital of Hungary?",
+    "correctAnswer": "Budapest",
+    "countryCode": "HU",
+    "imageUrl": "HU",
+    "mapCoordinates": {
+      "lat": 47.5,
+      "lng": 19.08
+    },
+    "options": []
+  },
+  {
+    "id": "20261213-07",
+    "type": "map",
+    "question": "This iconic temple complex is a UNESCO World Heritage site and a symbol of Cambodia. What is its name?",
+    "correctAnswer": "Angkor Wat",
+    "countryCode": "KH",
+    "imageUrl": "KH",
+    "mapCoordinates": {
+      "lat": 13.4125,
+      "lng": 103.867
+    },
+    "options": []
+  },
+  {
+    "id": "20261213-08",
+    "type": "map",
+    "question": "This famous bronze statue, inspired by Hans Christian Andersen's fairy tale, is a major tourist attraction in Copenhagen. What is it called?",
+    "correctAnswer": "The Little Mermaid",
+    "countryCode": "DK",
+    "imageUrl": "DK",
+    "mapCoordinates": {
+      "lat": 55.6928,
+      "lng": 12.599
+    },
+    "options": []
+  },
+  {
+    "id": "20261213-09",
+    "type": "map",
+    "question": "This picturesque lake with an island church and a medieval castle is a top tourist destination in Slovenia. Name the lake.",
+    "correctAnswer": "Lake Bled",
+    "countryCode": "SI",
+    "imageUrl": "SI",
+    "mapCoordinates": {
+      "lat": 46.3687,
+      "lng": 14.0938
+    },
+    "options": []
+  },
+  {
+    "id": "20261213-10",
+    "type": "map",
+    "question": "This well-preserved medieval old town, a UNESCO World Heritage site, is a historical heart of Estonia's capital. Which city is it in?",
+    "correctAnswer": "Tallinn",
+    "countryCode": "EE",
+    "imageUrl": "EE",
+    "mapCoordinates": {
+      "lat": 59.4369,
+      "lng": 24.7535
+    },
+    "options": []
+  }
+]
