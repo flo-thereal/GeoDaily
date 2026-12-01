@@ -1,0 +1,135 @@
+[
+  {
+    "id": "map-20261214-1",
+    "type": "map",
+    "question": "This vast freshwater lake, the deepest in the world, holds about 20% of the world's unfrozen surface fresh water. Where is it located?",
+    "correctAnswer": "Lake Baikal",
+    "countryCode": "RU",
+    "imageUrl": "RU",
+    "mapCoordinates": {
+      "lat": 53.5,
+      "lng": 108
+    },
+    "options": []
+  },
+  {
+    "id": "flag-20261214-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Kazakhstan",
+    "imageUrl": "KZ",
+    "options": [
+      "Belarus",
+      "Turkmenistan",
+      "Mongolia",
+      "Kazakhstan"
+    ],
+    "countryCode": "KZ"
+  },
+  {
+    "id": "capital-20261214-1",
+    "type": "capital",
+    "question": "Where is the capital of Ukraine?",
+    "correctAnswer": "Kyiv",
+    "countryCode": "UA",
+    "imageUrl": "UA",
+    "mapCoordinates": {
+      "lat": 50.43,
+      "lng": 30.52
+    },
+    "options": []
+  },
+  {
+    "id": "map-20261214-2",
+    "type": "map",
+    "question": "This historic site, once a church, then a mosque, and now a museum, is an architectural marvel in Istanbul. What is it called?",
+    "correctAnswer": "Hagia Sophia",
+    "countryCode": "TR",
+    "imageUrl": "TR",
+    "mapCoordinates": {
+      "lat": 41.0085,
+      "lng": 28.9798
+    },
+    "options": []
+  },
+  {
+    "id": "flag-20261214-2",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Kyrgyzstan",
+    "imageUrl": "KG",
+    "options": [
+      "Kyrgyzstan",
+      "Georgia",
+      "Afghanistan",
+      "Tajikistan"
+    ],
+    "countryCode": "KG"
+  },
+  {
+    "id": "capital-20261214-2",
+    "type": "capital",
+    "question": "Where is the capital of Malaysia?",
+    "correctAnswer": "Kuala Lumpur",
+    "countryCode": "MY",
+    "imageUrl": "MY",
+    "mapCoordinates": {
+      "lat": 3.17,
+      "lng": 101.7
+    },
+    "options": []
+  },
+  {
+    "id": "map-20261214-3",
+    "type": "map",
+    "question": "This enormous 9th-century Mahayana Buddhist temple in Central Java is the world's largest Buddhist temple. What is this famous landmark called?",
+    "correctAnswer": "Borobudur Temple",
+    "countryCode": "ID",
+    "imageUrl": "ID",
+    "mapCoordinates": {
+      "lat": -7.6074,
+      "lng": 110.2039
+    },
+    "options": []
+  },
+  {
+    "id": "flag-20261214-3",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Tajikistan",
+    "imageUrl": "TJ",
+    "options": [
+      "Bhutan",
+      "Tajikistan",
+      "Pakistan",
+      "Afghanistan"
+    ],
+    "countryCode": "TJ"
+  },
+  {
+    "id": "capital-20261214-3",
+    "type": "capital",
+    "question": "Where is the capital of Romania?",
+    "correctAnswer": "Bucharest",
+    "countryCode": "RO",
+    "imageUrl": "RO",
+    "mapCoordinates": {
+      "lat": 44.43,
+      "lng": 26.1
+    },
+    "options": []
+  },
+  {
+    "id": "map-20261214-4",
+    "type": "map",
+    "question": "This is the world's second-highest mountain, part of the Karakoram range. What is its name?",
+    "correctAnswer": "K2",
+    "countryCode": "PK",
+    "imageUrl": "PK",
+    "mapCoordinates": {
+      "lat": 35.8817,
+      "lng": 76.5132
+    },
+    "options": []
+  }
+]
