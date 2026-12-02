@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-LI-0",
+    "type": "map",
+    "question": "Where is Liechtenstein located?",
+    "correctAnswer": "Liechtenstein",
+    "options": [],
+    "countryCode": "LI",
+    "imageUrl": "LI",
+    "mapCoordinates": {
+      "lat": 47.2662,
+      "lng": 9.5375
+    }
+  },
+  {
+    "id": "flag-OM-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Oman",
+    "options": [
+      "Equatorial Guinea",
+      "Oman",
+      "Indonesia",
+      "Iceland"
+    ],
+    "countryCode": "OM",
+    "imageUrl": "OM"
+  },
+  {
+    "id": "capital-BR-2",
+    "type": "capital",
+    "question": "Where is the capital of Brazil?",
+    "correctAnswer": "Brasília",
+    "options": [],
+    "countryCode": "BR",
+    "mapCoordinates": {
+      "lat": -15.79,
+      "lng": -47.88
+    }
+  },
+  {
+    "id": "map-CD-3",
+    "type": "map",
+    "question": "Where is Democratic Republic of the Congo located?",
+    "correctAnswer": "Democratic Republic of the Congo",
+    "options": [],
+    "countryCode": "CD",
+    "imageUrl": "CD",
+    "mapCoordinates": {
+      "lat": -4.0383,
+      "lng": 21.7587
+    }
+  },
+  {
+    "id": "flag-SZ-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Eswatini",
+    "options": [
+      "Mongolia",
+      "Bangladesh",
+      "Eswatini",
+      "Vanuatu"
+    ],
+    "countryCode": "SZ",
+    "imageUrl": "SZ"
+  },
+  {
+    "id": "map-SM-5",
+    "type": "map",
+    "question": "Where is San Marino located?",
+    "correctAnswer": "San Marino",
+    "options": [],
+    "countryCode": "SM",
+    "imageUrl": "SM",
+    "mapCoordinates": {
+      "lat": 43.9424,
+      "lng": 12.4578
+    }
+  },
+  {
+    "id": "capital-LV-6",
+    "type": "capital",
+    "question": "Where is the capital of Latvia?",
+    "correctAnswer": "Riga",
+    "options": [],
+    "countryCode": "LV",
+    "mapCoordinates": {
+      "lat": 56.95,
+      "lng": 24.1
+    }
+  },
+  {
+    "id": "map-ML-7",
+    "type": "map",
+    "question": "Where is Mali located?",
+    "correctAnswer": "Mali",
+    "options": [],
+    "countryCode": "ML",
+    "imageUrl": "ML",
+    "mapCoordinates": {
+      "lat": 17.5707,
+      "lng": -3.9962
+    }
+  },
+  {
+    "id": "flag-GE-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Georgia",
+    "options": [
+      "South Africa",
+      "Liechtenstein",
+      "Georgia",
+      "San Marino"
+    ],
+    "countryCode": "GE",
+    "imageUrl": "GE"
+  },
+  {
+    "id": "capital-RW-9",
+    "type": "capital",
+    "question": "Where is the capital of Rwanda?",
+    "correctAnswer": "Kigali",
+    "options": [],
+    "countryCode": "RW",
+    "mapCoordinates": {
+      "lat": -1.95,
+      "lng": 30.05
+    }
+  }
+]
