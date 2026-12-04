@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-CL-0",
+    "type": "map",
+    "question": "Where is Chile located?",
+    "correctAnswer": "Chile",
+    "options": [],
+    "countryCode": "CL",
+    "imageUrl": "CL",
+    "mapCoordinates": {
+      "lat": -35.6751,
+      "lng": -71.543
+    }
+  },
+  {
+    "id": "flag-SV-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "El Salvador",
+    "options": [
+      "Tunisia",
+      "Ethiopia",
+      "Ukraine",
+      "El Salvador"
+    ],
+    "countryCode": "SV",
+    "imageUrl": "SV"
+  },
+  {
+    "id": "capital-TV-2",
+    "type": "capital",
+    "question": "Where is the capital of Tuvalu?",
+    "correctAnswer": "Funafuti",
+    "options": [],
+    "countryCode": "TV",
+    "mapCoordinates": {
+      "lat": -8.52,
+      "lng": 179.22
+    }
+  },
+  {
+    "id": "map-GW-3",
+    "type": "map",
+    "question": "Where is Guinea-Bissau located?",
+    "correctAnswer": "Guinea-Bissau",
+    "options": [],
+    "countryCode": "GW",
+    "imageUrl": "GW",
+    "mapCoordinates": {
+      "lat": 11.8037,
+      "lng": -15.1804
+    }
+  },
+  {
+    "id": "flag-EG-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Egypt",
+    "options": [
+      "Cyprus",
+      "Egypt",
+      "Saudi Arabia",
+      "Ghana"
+    ],
+    "countryCode": "EG",
+    "imageUrl": "EG"
+  },
+  {
+    "id": "map-MN-5",
+    "type": "map",
+    "question": "Where is Mongolia located?",
+    "correctAnswer": "Mongolia",
+    "options": [],
+    "countryCode": "MN",
+    "imageUrl": "MN",
+    "mapCoordinates": {
+      "lat": 46.8625,
+      "lng": 103.8467
+    }
+  },
+  {
+    "id": "capital-BT-6",
+    "type": "capital",
+    "question": "Where is the capital of Bhutan?",
+    "correctAnswer": "Thimphu",
+    "options": [],
+    "countryCode": "BT",
+    "mapCoordinates": {
+      "lat": 27.47,
+      "lng": 89.63
+    }
+  },
+  {
+    "id": "map-SC-7",
+    "type": "map",
+    "question": "Where is Seychelles located?",
+    "correctAnswer": "Seychelles",
+    "options": [],
+    "countryCode": "SC",
+    "imageUrl": "SC",
+    "mapCoordinates": {
+      "lat": -4.6796,
+      "lng": 55.492
+    }
+  },
+  {
+    "id": "flag-KW-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Kuwait",
+    "options": [
+      "Kazakhstan",
+      "Croatia",
+      "Cyprus",
+      "Kuwait"
+    ],
+    "countryCode": "KW",
+    "imageUrl": "KW"
+  },
+  {
+    "id": "capital-CM-9",
+    "type": "capital",
+    "question": "Where is the capital of Cameroon?",
+    "correctAnswer": "Yaoundé",
+    "options": [],
+    "countryCode": "CM",
+    "mapCoordinates": {
+      "lat": 3.85,
+      "lng": 11.5
+    }
+  }
+]
