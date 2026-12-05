@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-CV-0",
+    "type": "map",
+    "question": "Where is Cape Verde located?",
+    "correctAnswer": "Cape Verde",
+    "options": [],
+    "countryCode": "CV",
+    "imageUrl": "CV",
+    "mapCoordinates": {
+      "lat": 16.5388,
+      "lng": -23.0418
+    }
+  },
+  {
+    "id": "flag-QA-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Qatar",
+    "options": [
+      "United Kingdom",
+      "Qatar",
+      "Czechia",
+      "Austria"
+    ],
+    "countryCode": "QA",
+    "imageUrl": "QA"
+  },
+  {
+    "id": "capital-BJ-2",
+    "type": "capital",
+    "question": "Where is the capital of Benin?",
+    "correctAnswer": "Porto-Novo",
+    "options": [],
+    "countryCode": "BJ",
+    "mapCoordinates": {
+      "lat": 6.48,
+      "lng": 2.62
+    }
+  },
+  {
+    "id": "map-DJ-3",
+    "type": "map",
+    "question": "Where is Djibouti located?",
+    "correctAnswer": "Djibouti",
+    "options": [],
+    "countryCode": "DJ",
+    "imageUrl": "DJ",
+    "mapCoordinates": {
+      "lat": 11.8254,
+      "lng": 42.5905
+    }
+  },
+  {
+    "id": "flag-LS-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Lesotho",
+    "options": [
+      "Sri Lanka",
+      "Afghanistan",
+      "Costa Rica",
+      "Lesotho"
+    ],
+    "countryCode": "LS",
+    "imageUrl": "LS"
+  },
+  {
+    "id": "map-AF-5",
+    "type": "map",
+    "question": "Where is Afghanistan located?",
+    "correctAnswer": "Afghanistan",
+    "options": [],
+    "countryCode": "AF",
+    "imageUrl": "AF",
+    "mapCoordinates": {
+      "lat": 33.9391,
+      "lng": 67.2994
+    }
+  },
+  {
+    "id": "capital-SG-6",
+    "type": "capital",
+    "question": "Where is the capital of Singapore?",
+    "correctAnswer": "Singapore",
+    "options": [],
+    "countryCode": "SG",
+    "mapCoordinates": {
+      "lat": 1.28,
+      "lng": 103.85
+    }
+  },
+  {
+    "id": "map-MM-7",
+    "type": "map",
+    "question": "Where is Myanmar located?",
+    "correctAnswer": "Myanmar",
+    "options": [],
+    "countryCode": "MM",
+    "imageUrl": "MM",
+    "mapCoordinates": {
+      "lat": 21.9162,
+      "lng": 95.956
+    }
+  },
+  {
+    "id": "flag-IL-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Israel",
+    "options": [
+      "Israel",
+      "China",
+      "Indonesia",
+      "Ireland"
+    ],
+    "countryCode": "IL",
+    "imageUrl": "IL"
+  },
+  {
+    "id": "capital-ME-9",
+    "type": "capital",
+    "question": "Where is the capital of Montenegro?",
+    "correctAnswer": "Podgorica",
+    "options": [],
+    "countryCode": "ME",
+    "mapCoordinates": {
+      "lat": 42.43,
+      "lng": 19.27
+    }
+  }
+]
