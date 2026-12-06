@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-IN-0",
+    "type": "map",
+    "question": "Where is India located?",
+    "correctAnswer": "India",
+    "options": [],
+    "countryCode": "IN",
+    "imageUrl": "IN",
+    "mapCoordinates": {
+      "lat": 20.5937,
+      "lng": 78.9629
+    }
+  },
+  {
+    "id": "flag-SK-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Slovakia",
+    "options": [
+      "Somalia",
+      "Malaysia",
+      "Palestine",
+      "Slovakia"
+    ],
+    "countryCode": "SK",
+    "imageUrl": "SK"
+  },
+  {
+    "id": "capital-AG-2",
+    "type": "capital",
+    "question": "Where is the capital of Antigua and Barbuda?",
+    "correctAnswer": "Saint John's",
+    "options": [],
+    "countryCode": "AG",
+    "mapCoordinates": {
+      "lat": 17.12,
+      "lng": -61.85
+    }
+  },
+  {
+    "id": "map-BB-3",
+    "type": "map",
+    "question": "Where is Barbados located?",
+    "correctAnswer": "Barbados",
+    "options": [],
+    "countryCode": "BB",
+    "imageUrl": "BB",
+    "mapCoordinates": {
+      "lat": 13.1939,
+      "lng": -59.5432
+    }
+  },
+  {
+    "id": "flag-KM-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Comoros",
+    "options": [
+      "Ethiopia",
+      "Chad",
+      "Comoros",
+      "Indonesia"
+    ],
+    "countryCode": "KM",
+    "imageUrl": "KM"
+  },
+  {
+    "id": "map-IR-5",
+    "type": "map",
+    "question": "Where is Iran located?",
+    "correctAnswer": "Iran",
+    "options": [],
+    "countryCode": "IR",
+    "imageUrl": "IR",
+    "mapCoordinates": {
+      "lat": 32.4279,
+      "lng": 53.688
+    }
+  },
+  {
+    "id": "capital-SE-6",
+    "type": "capital",
+    "question": "Where is the capital of Sweden?",
+    "correctAnswer": "Stockholm",
+    "options": [],
+    "countryCode": "SE",
+    "mapCoordinates": {
+      "lat": 59.33,
+      "lng": 18.05
+    }
+  },
+  {
+    "id": "map-ZW-7",
+    "type": "map",
+    "question": "Where is Zimbabwe located?",
+    "correctAnswer": "Zimbabwe",
+    "options": [],
+    "countryCode": "ZW",
+    "imageUrl": "ZW",
+    "mapCoordinates": {
+      "lat": -19.0154,
+      "lng": 29.1549
+    }
+  },
+  {
+    "id": "flag-MT-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Malta",
+    "options": [
+      "North Korea",
+      "Malta",
+      "Czechia",
+      "Japan"
+    ],
+    "countryCode": "MT",
+    "imageUrl": "MT"
+  },
+  {
+    "id": "capital-TN-9",
+    "type": "capital",
+    "question": "Where is the capital of Tunisia?",
+    "correctAnswer": "Tunis",
+    "options": [],
+    "countryCode": "TN",
+    "mapCoordinates": {
+      "lat": 36.8,
+      "lng": 10.18
+    }
+  }
+]
