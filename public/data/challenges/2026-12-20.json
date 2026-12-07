@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-PT-0",
+    "type": "map",
+    "question": "Where is Portugal located?",
+    "correctAnswer": "Portugal",
+    "options": [],
+    "countryCode": "PT",
+    "imageUrl": "PT",
+    "mapCoordinates": {
+      "lat": 39.3999,
+      "lng": -8.2245
+    }
+  },
+  {
+    "id": "flag-MG-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Madagascar",
+    "options": [
+      "Kazakhstan",
+      "Gambia",
+      "Madagascar",
+      "Mali"
+    ],
+    "countryCode": "MG",
+    "imageUrl": "MG"
+  },
+  {
+    "id": "capital-GN-2",
+    "type": "capital",
+    "question": "Where is the capital of Guinea?",
+    "correctAnswer": "Conakry",
+    "options": [],
+    "countryCode": "GN",
+    "mapCoordinates": {
+      "lat": 9.5,
+      "lng": -13.7
+    }
+  },
+  {
+    "id": "map-VU-3",
+    "type": "map",
+    "question": "Where is Vanuatu located?",
+    "correctAnswer": "Vanuatu",
+    "options": [],
+    "countryCode": "VU",
+    "imageUrl": "VU",
+    "mapCoordinates": {
+      "lat": -17.7404,
+      "lng": 168.3045
+    }
+  },
+  {
+    "id": "flag-GR-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Greece",
+    "options": [
+      "Japan",
+      "Switzerland",
+      "Greece",
+      "Malta"
+    ],
+    "countryCode": "GR",
+    "imageUrl": "GR"
+  },
+  {
+    "id": "map-CH-5",
+    "type": "map",
+    "question": "Where is Switzerland located?",
+    "correctAnswer": "Switzerland",
+    "options": [],
+    "countryCode": "CH",
+    "imageUrl": "CH",
+    "mapCoordinates": {
+      "lat": 46.8182,
+      "lng": 8.2275
+    }
+  },
+  {
+    "id": "capital-MU-6",
+    "type": "capital",
+    "question": "Where is the capital of Mauritius?",
+    "correctAnswer": "Port Louis",
+    "options": [],
+    "countryCode": "MU",
+    "mapCoordinates": {
+      "lat": -20.15,
+      "lng": 57.48
+    }
+  },
+  {
+    "id": "map-VN-7",
+    "type": "map",
+    "question": "Where is Vietnam located?",
+    "correctAnswer": "Vietnam",
+    "options": [],
+    "countryCode": "VN",
+    "imageUrl": "VN",
+    "mapCoordinates": {
+      "lat": 14.0583,
+      "lng": 108.2772
+    }
+  },
+  {
+    "id": "flag-BE-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Belgium",
+    "options": [
+      "Finland",
+      "Trinidad and Tobago",
+      "Greece",
+      "Belgium"
+    ],
+    "countryCode": "BE",
+    "imageUrl": "BE"
+  },
+  {
+    "id": "capital-MC-9",
+    "type": "capital",
+    "question": "Where is the capital of Monaco?",
+    "correctAnswer": "Monaco",
+    "options": [],
+    "countryCode": "MC",
+    "mapCoordinates": {
+      "lat": 43.73,
+      "lng": 7.42
+    }
+  }
+]
