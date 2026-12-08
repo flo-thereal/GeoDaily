@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-CG-0",
+    "type": "map",
+    "question": "Where is Congo located?",
+    "correctAnswer": "Congo",
+    "options": [],
+    "countryCode": "CG",
+    "imageUrl": "CG",
+    "mapCoordinates": {
+      "lat": -4.0383,
+      "lng": 21.7587
+    }
+  },
+  {
+    "id": "flag-SN-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Senegal",
+    "options": [
+      "Kuwait",
+      "Senegal",
+      "Philippines",
+      "Lebanon"
+    ],
+    "countryCode": "SN",
+    "imageUrl": "SN"
+  },
+  {
+    "id": "capital-LU-2",
+    "type": "capital",
+    "question": "Where is the capital of Luxembourg?",
+    "correctAnswer": "Luxembourg City",
+    "options": [],
+    "countryCode": "LU",
+    "mapCoordinates": {
+      "lat": 49.6,
+      "lng": 6.12
+    }
+  },
+  {
+    "id": "map-TW-3",
+    "type": "map",
+    "question": "Where is Taiwan located?",
+    "correctAnswer": "Taiwan",
+    "options": [],
+    "countryCode": "TW",
+    "imageUrl": "TW",
+    "mapCoordinates": {
+      "lat": 23.6978,
+      "lng": 120.9605
+    }
+  },
+  {
+    "id": "flag-PY-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Paraguay",
+    "options": [
+      "Azerbaijan",
+      "Lebanon",
+      "Paraguay",
+      "Luxembourg"
+    ],
+    "countryCode": "PY",
+    "imageUrl": "PY"
+  },
+  {
+    "id": "map-UG-5",
+    "type": "map",
+    "question": "Where is Uganda located?",
+    "correctAnswer": "Uganda",
+    "options": [],
+    "countryCode": "UG",
+    "imageUrl": "UG",
+    "mapCoordinates": {
+      "lat": 1.3733,
+      "lng": 32.2903
+    }
+  },
+  {
+    "id": "capital-PW-6",
+    "type": "capital",
+    "question": "Where is the capital of Palau?",
+    "correctAnswer": "Ngerulmud",
+    "options": [],
+    "countryCode": "PW",
+    "mapCoordinates": {
+      "lat": 7.5,
+      "lng": 134.62
+    }
+  },
+  {
+    "id": "map-CU-7",
+    "type": "map",
+    "question": "Where is Cuba located?",
+    "correctAnswer": "Cuba",
+    "options": [],
+    "countryCode": "CU",
+    "imageUrl": "CU",
+    "mapCoordinates": {
+      "lat": 21.5218,
+      "lng": -77.7812
+    }
+  },
+  {
+    "id": "flag-MZ-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Mozambique",
+    "options": [
+      "Kyrgyzstan",
+      "Hungary",
+      "Saint Kitts and Nevis",
+      "Mozambique"
+    ],
+    "countryCode": "MZ",
+    "imageUrl": "MZ"
+  },
+  {
+    "id": "capital-PA-9",
+    "type": "capital",
+    "question": "Where is the capital of Panama?",
+    "correctAnswer": "Panama City",
+    "options": [],
+    "countryCode": "PA",
+    "mapCoordinates": {
+      "lat": 8.97,
+      "lng": -79.53
+    }
+  }
+]
