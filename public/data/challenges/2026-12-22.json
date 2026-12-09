@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-JO-0",
+    "type": "map",
+    "question": "Where is Jordan located?",
+    "correctAnswer": "Jordan",
+    "options": [],
+    "countryCode": "JO",
+    "imageUrl": "JO",
+    "mapCoordinates": {
+      "lat": 30.5852,
+      "lng": 36.2384
+    }
+  },
+  {
+    "id": "flag-IS-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Iceland",
+    "options": [
+      "Bahamas",
+      "Liechtenstein",
+      "Iceland",
+      "Cyprus"
+    ],
+    "countryCode": "IS",
+    "imageUrl": "IS"
+  },
+  {
+    "id": "capital-DZ-2",
+    "type": "capital",
+    "question": "Where is the capital of Algeria?",
+    "correctAnswer": "Algiers",
+    "options": [],
+    "countryCode": "DZ",
+    "mapCoordinates": {
+      "lat": 36.75,
+      "lng": 3.05
+    }
+  },
+  {
+    "id": "map-GB-3",
+    "type": "map",
+    "question": "Where is United Kingdom located?",
+    "correctAnswer": "United Kingdom",
+    "options": [],
+    "countryCode": "GB",
+    "imageUrl": "GB",
+    "mapCoordinates": {
+      "lat": 55.3781,
+      "lng": -3.436
+    }
+  },
+  {
+    "id": "flag-UA-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Ukraine",
+    "options": [
+      "Ukraine",
+      "Marshall Islands",
+      "Malaysia",
+      "Kuwait"
+    ],
+    "countryCode": "UA",
+    "imageUrl": "UA"
+  },
+  {
+    "id": "map-MH-5",
+    "type": "map",
+    "question": "Where is Marshall Islands located?",
+    "correctAnswer": "Marshall Islands",
+    "options": [],
+    "countryCode": "MH",
+    "imageUrl": "MH",
+    "mapCoordinates": {
+      "lat": 7.1315,
+      "lng": 171.1845
+    }
+  },
+  {
+    "id": "capital-MD-6",
+    "type": "capital",
+    "question": "Where is the capital of Moldova?",
+    "correctAnswer": "Chișinău",
+    "options": [],
+    "countryCode": "MD",
+    "mapCoordinates": {
+      "lat": 47.01,
+      "lng": 28.9
+    }
+  },
+  {
+    "id": "map-LT-7",
+    "type": "map",
+    "question": "Where is Lithuania located?",
+    "correctAnswer": "Lithuania",
+    "options": [],
+    "countryCode": "LT",
+    "imageUrl": "LT",
+    "mapCoordinates": {
+      "lat": 55.1694,
+      "lng": 23.8813
+    }
+  },
+  {
+    "id": "flag-AE-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "United Arab Emirates",
+    "options": [
+      "Cyprus",
+      "Botswana",
+      "Malta",
+      "United Arab Emirates"
+    ],
+    "countryCode": "AE",
+    "imageUrl": "AE"
+  },
+  {
+    "id": "capital-KN-9",
+    "type": "capital",
+    "question": "Where is the capital of Saint Kitts and Nevis?",
+    "correctAnswer": "Basseterre",
+    "options": [],
+    "countryCode": "KN",
+    "mapCoordinates": {
+      "lat": 17.3,
+      "lng": -62.72
+    }
+  }
+]
