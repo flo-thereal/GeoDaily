@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-PL-0",
+    "type": "map",
+    "question": "Where is Poland located?",
+    "correctAnswer": "Poland",
+    "options": [],
+    "countryCode": "PL",
+    "imageUrl": "PL",
+    "mapCoordinates": {
+      "lat": 51.9194,
+      "lng": 19.1451
+    }
+  },
+  {
+    "id": "flag-AZ-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Azerbaijan",
+    "options": [
+      "Azerbaijan",
+      "Ecuador",
+      "Poland",
+      "Morocco"
+    ],
+    "countryCode": "AZ",
+    "imageUrl": "AZ"
+  },
+  {
+    "id": "capital-AU-2",
+    "type": "capital",
+    "question": "Where is the capital of Australia?",
+    "correctAnswer": "Canberra",
+    "options": [],
+    "countryCode": "AU",
+    "mapCoordinates": {
+      "lat": -35.27,
+      "lng": 149.13
+    }
+  },
+  {
+    "id": "map-MR-3",
+    "type": "map",
+    "question": "Where is Mauritania located?",
+    "correctAnswer": "Mauritania",
+    "options": [],
+    "countryCode": "MR",
+    "imageUrl": "MR",
+    "mapCoordinates": {
+      "lat": 21.0079,
+      "lng": -10.9408
+    }
+  },
+  {
+    "id": "flag-TM-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Turkmenistan",
+    "options": [
+      "Paraguay",
+      "Turkmenistan",
+      "Mozambique",
+      "Central African Republic"
+    ],
+    "countryCode": "TM",
+    "imageUrl": "TM"
+  },
+  {
+    "id": "map-TL-5",
+    "type": "map",
+    "question": "Where is Timor-Leste located?",
+    "correctAnswer": "Timor-Leste",
+    "options": [],
+    "countryCode": "TL",
+    "imageUrl": "TL",
+    "mapCoordinates": {
+      "lat": -8.8383,
+      "lng": 125.8272
+    }
+  },
+  {
+    "id": "capital-CD-6",
+    "type": "capital",
+    "question": "Where is the capital of Democratic Republic of the Congo?",
+    "correctAnswer": "Kinshasa",
+    "options": [],
+    "countryCode": "CD",
+    "mapCoordinates": {
+      "lat": -4.32,
+      "lng": 15.3
+    }
+  },
+  {
+    "id": "map-PS-7",
+    "type": "map",
+    "question": "Where is Palestine located?",
+    "correctAnswer": "Palestine",
+    "options": [],
+    "countryCode": "PS",
+    "imageUrl": "PS",
+    "mapCoordinates": {
+      "lat": 31.9454,
+      "lng": 35.2338
+    }
+  },
+  {
+    "id": "flag-OM-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Oman",
+    "options": [
+      "Israel",
+      "Norway",
+      "Oman",
+      "Honduras"
+    ],
+    "countryCode": "OM",
+    "imageUrl": "OM"
+  },
+  {
+    "id": "capital-SM-9",
+    "type": "capital",
+    "question": "Where is the capital of San Marino?",
+    "correctAnswer": "San Marino",
+    "options": [],
+    "countryCode": "SM",
+    "mapCoordinates": {
+      "lat": 43.94,
+      "lng": 12.45
+    }
+  }
+]
