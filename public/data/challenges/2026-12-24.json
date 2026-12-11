@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-LK-0",
+    "type": "map",
+    "question": "Where is Sri Lanka located?",
+    "correctAnswer": "Sri Lanka",
+    "options": [],
+    "countryCode": "LK",
+    "imageUrl": "LK",
+    "mapCoordinates": {
+      "lat": 7.8731,
+      "lng": 80.7718
+    }
+  },
+  {
+    "id": "flag-AR-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Argentina",
+    "options": [
+      "South Sudan",
+      "Saint Vincent and the Grenadines",
+      "Argentina",
+      "Nepal"
+    ],
+    "countryCode": "AR",
+    "imageUrl": "AR"
+  },
+  {
+    "id": "capital-TO-2",
+    "type": "capital",
+    "question": "Where is the capital of Tonga?",
+    "correctAnswer": "Nuku'alofa",
+    "options": [],
+    "countryCode": "TO",
+    "mapCoordinates": {
+      "lat": -21.13,
+      "lng": -175.2
+    }
+  },
+  {
+    "id": "map-ES-3",
+    "type": "map",
+    "question": "Where is Spain located?",
+    "correctAnswer": "Spain",
+    "options": [],
+    "countryCode": "ES",
+    "imageUrl": "ES",
+    "mapCoordinates": {
+      "lat": 40.4637,
+      "lng": -3.7492
+    }
+  },
+  {
+    "id": "flag-CM-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Cameroon",
+    "options": [
+      "Democratic Republic of the Congo",
+      "Cameroon",
+      "Eswatini",
+      "Barbados"
+    ],
+    "countryCode": "CM",
+    "imageUrl": "CM"
+  },
+  {
+    "id": "map-TG-5",
+    "type": "map",
+    "question": "Where is Togo located?",
+    "correctAnswer": "Togo",
+    "options": [],
+    "countryCode": "TG",
+    "imageUrl": "TG",
+    "mapCoordinates": {
+      "lat": 6.1256,
+      "lng": 1.2317
+    }
+  },
+  {
+    "id": "capital-WS-6",
+    "type": "capital",
+    "question": "Where is the capital of Samoa?",
+    "correctAnswer": "Apia",
+    "options": [],
+    "countryCode": "WS",
+    "mapCoordinates": {
+      "lat": -13.82,
+      "lng": -171.77
+    }
+  },
+  {
+    "id": "map-BO-7",
+    "type": "map",
+    "question": "Where is Bolivia located?",
+    "correctAnswer": "Bolivia",
+    "options": [],
+    "countryCode": "BO",
+    "imageUrl": "BO",
+    "mapCoordinates": {
+      "lat": -16.2902,
+      "lng": -63.5887
+    }
+  },
+  {
+    "id": "flag-AT-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Austria",
+    "options": [
+      "Grenada",
+      "Austria",
+      "Bulgaria",
+      "Angola"
+    ],
+    "countryCode": "AT",
+    "imageUrl": "AT"
+  },
+  {
+    "id": "capital-RW-9",
+    "type": "capital",
+    "question": "Where is the capital of Rwanda?",
+    "correctAnswer": "Kigali",
+    "options": [],
+    "countryCode": "RW",
+    "mapCoordinates": {
+      "lat": -1.95,
+      "lng": 30.05
+    }
+  }
+]
