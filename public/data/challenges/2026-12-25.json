@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-SD-0",
+    "type": "map",
+    "question": "Where is Sudan located?",
+    "correctAnswer": "Sudan",
+    "options": [],
+    "countryCode": "SD",
+    "imageUrl": "SD",
+    "mapCoordinates": {
+      "lat": 12.8628,
+      "lng": 30.2176
+    }
+  },
+  {
+    "id": "flag-CY-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Cyprus",
+    "options": [
+      "Zimbabwe",
+      "Cyprus",
+      "Guyana",
+      "Chad"
+    ],
+    "countryCode": "CY",
+    "imageUrl": "CY"
+  },
+  {
+    "id": "capital-BH-2",
+    "type": "capital",
+    "question": "Where is the capital of Bahrain?",
+    "correctAnswer": "Manama",
+    "options": [],
+    "countryCode": "BH",
+    "mapCoordinates": {
+      "lat": 26.23,
+      "lng": 50.57
+    }
+  },
+  {
+    "id": "map-EC-3",
+    "type": "map",
+    "question": "Where is Ecuador located?",
+    "correctAnswer": "Ecuador",
+    "options": [],
+    "countryCode": "EC",
+    "imageUrl": "EC",
+    "mapCoordinates": {
+      "lat": -1.8312,
+      "lng": -78.1834
+    }
+  },
+  {
+    "id": "flag-NA-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Namibia",
+    "options": [
+      "Ukraine",
+      "Israel",
+      "Democratic Republic of the Congo",
+      "Namibia"
+    ],
+    "countryCode": "NA",
+    "imageUrl": "NA"
+  },
+  {
+    "id": "map-BF-5",
+    "type": "map",
+    "question": "Where is Burkina Faso located?",
+    "correctAnswer": "Burkina Faso",
+    "options": [],
+    "countryCode": "BF",
+    "imageUrl": "BF",
+    "mapCoordinates": {
+      "lat": 12.2381,
+      "lng": -1.5616
+    }
+  },
+  {
+    "id": "capital-PK-6",
+    "type": "capital",
+    "question": "Where is the capital of Pakistan?",
+    "correctAnswer": "Islamabad",
+    "options": [],
+    "countryCode": "PK",
+    "mapCoordinates": {
+      "lat": 33.68,
+      "lng": 73.05
+    }
+  },
+  {
+    "id": "map-BZ-7",
+    "type": "map",
+    "question": "Where is Belize located?",
+    "correctAnswer": "Belize",
+    "options": [],
+    "countryCode": "BZ",
+    "imageUrl": "BZ",
+    "mapCoordinates": {
+      "lat": 17.1899,
+      "lng": -88.7979
+    }
+  },
+  {
+    "id": "flag-GE-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Georgia",
+    "options": [
+      "Iceland",
+      "Bahrain",
+      "Georgia",
+      "Antigua and Barbuda"
+    ],
+    "countryCode": "GE",
+    "imageUrl": "GE"
+  },
+  {
+    "id": "capital-RU-9",
+    "type": "capital",
+    "question": "Where is the capital of Russia?",
+    "correctAnswer": "Moscow",
+    "options": [],
+    "countryCode": "RU",
+    "mapCoordinates": {
+      "lat": 55.75,
+      "lng": 37.6
+    }
+  }
+]
