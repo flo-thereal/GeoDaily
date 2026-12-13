@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-MN-0",
+    "type": "map",
+    "question": "Where is Mongolia located?",
+    "correctAnswer": "Mongolia",
+    "options": [],
+    "countryCode": "MN",
+    "imageUrl": "MN",
+    "mapCoordinates": {
+      "lat": 46.8625,
+      "lng": 103.8467
+    }
+  },
+  {
+    "id": "flag-KH-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Cambodia",
+    "options": [
+      "Cambodia",
+      "Philippines",
+      "Costa Rica",
+      "Ivory Coast"
+    ],
+    "countryCode": "KH",
+    "imageUrl": "KH"
+  },
+  {
+    "id": "capital-FR-2",
+    "type": "capital",
+    "question": "Where is the capital of France?",
+    "correctAnswer": "Paris",
+    "options": [],
+    "countryCode": "FR",
+    "mapCoordinates": {
+      "lat": 48.87,
+      "lng": 2.33
+    }
+  },
+  {
+    "id": "map-PH-3",
+    "type": "map",
+    "question": "Where is Philippines located?",
+    "correctAnswer": "Philippines",
+    "options": [],
+    "countryCode": "PH",
+    "imageUrl": "PH",
+    "mapCoordinates": {
+      "lat": 12.8797,
+      "lng": 121.774
+    }
+  },
+  {
+    "id": "flag-FM-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Micronesia",
+    "options": [
+      "Micronesia",
+      "Japan",
+      "Hungary",
+      "New Zealand"
+    ],
+    "countryCode": "FM",
+    "imageUrl": "FM"
+  },
+  {
+    "id": "map-UZ-5",
+    "type": "map",
+    "question": "Where is Uzbekistan located?",
+    "correctAnswer": "Uzbekistan",
+    "options": [],
+    "countryCode": "UZ",
+    "imageUrl": "UZ",
+    "mapCoordinates": {
+      "lat": 41.3775,
+      "lng": 64.5853
+    }
+  },
+  {
+    "id": "capital-ME-6",
+    "type": "capital",
+    "question": "Where is the capital of Montenegro?",
+    "correctAnswer": "Podgorica",
+    "options": [],
+    "countryCode": "ME",
+    "mapCoordinates": {
+      "lat": 42.43,
+      "lng": 19.27
+    }
+  },
+  {
+    "id": "map-VC-7",
+    "type": "map",
+    "question": "Where is Saint Vincent and the Grenadines located?",
+    "correctAnswer": "Saint Vincent and the Grenadines",
+    "options": [],
+    "countryCode": "VC",
+    "imageUrl": "VC",
+    "mapCoordinates": {
+      "lat": 12.9843,
+      "lng": -61.2872
+    }
+  },
+  {
+    "id": "flag-LC-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Saint Lucia",
+    "options": [
+      "Marshall Islands",
+      "Mali",
+      "Montenegro",
+      "Saint Lucia"
+    ],
+    "countryCode": "LC",
+    "imageUrl": "LC"
+  },
+  {
+    "id": "capital-DM-9",
+    "type": "capital",
+    "question": "Where is the capital of Dominica?",
+    "correctAnswer": "Roseau",
+    "options": [],
+    "countryCode": "DM",
+    "mapCoordinates": {
+      "lat": 15.3,
+      "lng": -61.4
+    }
+  }
+]
