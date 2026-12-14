@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-US-0",
+    "type": "map",
+    "question": "Where is United States located?",
+    "correctAnswer": "United States",
+    "options": [],
+    "countryCode": "US",
+    "imageUrl": "US",
+    "mapCoordinates": {
+      "lat": 37.0902,
+      "lng": -95.7129
+    }
+  },
+  {
+    "id": "flag-ER-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Eritrea",
+    "options": [
+      "Slovakia",
+      "Sri Lanka",
+      "Denmark",
+      "Eritrea"
+    ],
+    "countryCode": "ER",
+    "imageUrl": "ER"
+  },
+  {
+    "id": "capital-BY-2",
+    "type": "capital",
+    "question": "Where is the capital of Belarus?",
+    "correctAnswer": "Minsk",
+    "options": [],
+    "countryCode": "BY",
+    "mapCoordinates": {
+      "lat": 53.9,
+      "lng": 27.57
+    }
+  },
+  {
+    "id": "map-BS-3",
+    "type": "map",
+    "question": "Where is Bahamas located?",
+    "correctAnswer": "Bahamas",
+    "options": [],
+    "countryCode": "BS",
+    "imageUrl": "BS",
+    "mapCoordinates": {
+      "lat": 24.2155,
+      "lng": -76.0789
+    }
+  },
+  {
+    "id": "flag-LV-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Latvia",
+    "options": [
+      "Somalia",
+      "Latvia",
+      "Italy",
+      "Libya"
+    ],
+    "countryCode": "LV",
+    "imageUrl": "LV"
+  },
+  {
+    "id": "map-JM-5",
+    "type": "map",
+    "question": "Where is Jamaica located?",
+    "correctAnswer": "Jamaica",
+    "options": [],
+    "countryCode": "JM",
+    "imageUrl": "JM",
+    "mapCoordinates": {
+      "lat": 18.1096,
+      "lng": -77.2975
+    }
+  },
+  {
+    "id": "capital-BN-6",
+    "type": "capital",
+    "question": "Where is the capital of Brunei?",
+    "correctAnswer": "Bandar Seri Begawan",
+    "options": [],
+    "countryCode": "BN",
+    "mapCoordinates": {
+      "lat": 4.88,
+      "lng": 114.93
+    }
+  },
+  {
+    "id": "map-ST-7",
+    "type": "map",
+    "question": "Where is São Tomé and Príncipe located?",
+    "correctAnswer": "São Tomé and Príncipe",
+    "options": [],
+    "countryCode": "ST",
+    "imageUrl": "ST",
+    "mapCoordinates": {
+      "lat": 0.3163,
+      "lng": 6.7297
+    }
+  },
+  {
+    "id": "flag-NI-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Nicaragua",
+    "options": [
+      "Andorra",
+      "Nicaragua",
+      "Japan",
+      "Belize"
+    ],
+    "countryCode": "NI",
+    "imageUrl": "NI"
+  },
+  {
+    "id": "capital-GY-9",
+    "type": "capital",
+    "question": "Where is the capital of Guyana?",
+    "correctAnswer": "Georgetown",
+    "options": [],
+    "countryCode": "GY",
+    "mapCoordinates": {
+      "lat": 6.8,
+      "lng": -58.15
+    }
+  }
+]
