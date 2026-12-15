@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-AL-0",
+    "type": "map",
+    "question": "Where is Albania located?",
+    "correctAnswer": "Albania",
+    "options": [],
+    "countryCode": "AL",
+    "imageUrl": "AL",
+    "mapCoordinates": {
+      "lat": 41.1533,
+      "lng": 20.1683
+    }
+  },
+  {
+    "id": "flag-LB-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Lebanon",
+    "options": [
+      "Israel",
+      "Cape Verde",
+      "Lebanon",
+      "Sweden"
+    ],
+    "countryCode": "LB",
+    "imageUrl": "LB"
+  },
+  {
+    "id": "capital-CA-2",
+    "type": "capital",
+    "question": "Where is the capital of Canada?",
+    "correctAnswer": "Ottawa",
+    "options": [],
+    "countryCode": "CA",
+    "mapCoordinates": {
+      "lat": 45.42,
+      "lng": -75.7
+    }
+  },
+  {
+    "id": "map-SE-3",
+    "type": "map",
+    "question": "Where is Sweden located?",
+    "correctAnswer": "Sweden",
+    "options": [],
+    "countryCode": "SE",
+    "imageUrl": "SE",
+    "mapCoordinates": {
+      "lat": 60.1282,
+      "lng": 18.6435
+    }
+  },
+  {
+    "id": "flag-TH-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Thailand",
+    "options": [
+      "Armenia",
+      "Thailand",
+      "Grenada",
+      "Democratic Republic of the Congo"
+    ],
+    "countryCode": "TH",
+    "imageUrl": "TH"
+  },
+  {
+    "id": "map-CF-5",
+    "type": "map",
+    "question": "Where is Central African Republic located?",
+    "correctAnswer": "Central African Republic",
+    "options": [],
+    "countryCode": "CF",
+    "imageUrl": "CF",
+    "mapCoordinates": {
+      "lat": 6.6111,
+      "lng": 20.9394
+    }
+  },
+  {
+    "id": "capital-LI-6",
+    "type": "capital",
+    "question": "Where is the capital of Liechtenstein?",
+    "correctAnswer": "Vaduz",
+    "options": [],
+    "countryCode": "LI",
+    "mapCoordinates": {
+      "lat": 47.13,
+      "lng": 9.52
+    }
+  },
+  {
+    "id": "map-SS-7",
+    "type": "map",
+    "question": "Where is South Sudan located?",
+    "correctAnswer": "South Sudan",
+    "options": [],
+    "countryCode": "SS",
+    "imageUrl": "SS",
+    "mapCoordinates": {
+      "lat": 6.877,
+      "lng": 31.307
+    }
+  },
+  {
+    "id": "flag-HU-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Hungary",
+    "options": [
+      "Slovenia",
+      "Hungary",
+      "Peru",
+      "Honduras"
+    ],
+    "countryCode": "HU",
+    "imageUrl": "HU"
+  },
+  {
+    "id": "capital-SB-9",
+    "type": "capital",
+    "question": "Where is the capital of Solomon Islands?",
+    "correctAnswer": "Honiara",
+    "options": [],
+    "countryCode": "SB",
+    "mapCoordinates": {
+      "lat": -9.43,
+      "lng": 159.95
+    }
+  }
+]
