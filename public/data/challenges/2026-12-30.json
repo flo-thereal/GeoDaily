@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-TV-0",
+    "type": "map",
+    "question": "Where is Tuvalu located?",
+    "correctAnswer": "Tuvalu",
+    "options": [],
+    "countryCode": "TV",
+    "imageUrl": "TV",
+    "mapCoordinates": {
+      "lat": -8.5211,
+      "lng": 179.1982
+    }
+  },
+  {
+    "id": "flag-LY-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Libya",
+    "options": [
+      "Libya",
+      "Ethiopia",
+      "Honduras",
+      "Grenada"
+    ],
+    "countryCode": "LY",
+    "imageUrl": "LY"
+  },
+  {
+    "id": "capital-CI-2",
+    "type": "capital",
+    "question": "Where is the capital of Ivory Coast?",
+    "correctAnswer": "Yamoussoukro",
+    "options": [],
+    "countryCode": "CI",
+    "mapCoordinates": {
+      "lat": 6.82,
+      "lng": -5.27
+    }
+  },
+  {
+    "id": "map-TT-3",
+    "type": "map",
+    "question": "Where is Trinidad and Tobago located?",
+    "correctAnswer": "Trinidad and Tobago",
+    "options": [],
+    "countryCode": "TT",
+    "imageUrl": "TT",
+    "mapCoordinates": {
+      "lat": 10.6918,
+      "lng": -61.2225
+    }
+  },
+  {
+    "id": "flag-UY-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Uruguay",
+    "options": [
+      "Uruguay",
+      "Uganda",
+      "Yemen",
+      "Peru"
+    ],
+    "countryCode": "UY",
+    "imageUrl": "UY"
+  },
+  {
+    "id": "map-BI-5",
+    "type": "map",
+    "question": "Where is Burundi located?",
+    "correctAnswer": "Burundi",
+    "options": [],
+    "countryCode": "BI",
+    "imageUrl": "BI",
+    "mapCoordinates": {
+      "lat": -3.3731,
+      "lng": 29.9189
+    }
+  },
+  {
+    "id": "capital-KR-6",
+    "type": "capital",
+    "question": "Where is the capital of South Korea?",
+    "correctAnswer": "Seoul",
+    "options": [],
+    "countryCode": "KR",
+    "mapCoordinates": {
+      "lat": 37.55,
+      "lng": 126.98
+    }
+  },
+  {
+    "id": "map-TD-7",
+    "type": "map",
+    "question": "Where is Chad located?",
+    "correctAnswer": "Chad",
+    "options": [],
+    "countryCode": "TD",
+    "imageUrl": "TD",
+    "mapCoordinates": {
+      "lat": 15.473,
+      "lng": 18.7322
+    }
+  },
+  {
+    "id": "flag-BT-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Bhutan",
+    "options": [
+      "Bhutan",
+      "Brunei",
+      "Mali",
+      "Morocco"
+    ],
+    "countryCode": "BT",
+    "imageUrl": "BT"
+  },
+  {
+    "id": "capital-GR-9",
+    "type": "capital",
+    "question": "Where is the capital of Greece?",
+    "correctAnswer": "Athens",
+    "options": [],
+    "countryCode": "GR",
+    "mapCoordinates": {
+      "lat": 37.98,
+      "lng": 23.73
+    }
+  }
+]
