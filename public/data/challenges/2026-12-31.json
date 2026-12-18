@@ -1,0 +1,135 @@
+[
+  {
+    "id": "q-2026-12-31-01",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Brazil",
+    "imageUrl": "BR",
+    "options": [
+      "Colombia",
+      "Portugal",
+      "Brazil",
+      "Argentina"
+    ],
+    "countryCode": "BR"
+  },
+  {
+    "id": "q-2026-12-31-02",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Japan",
+    "imageUrl": "JP",
+    "options": [
+      "China",
+      "Vietnam",
+      "Japan",
+      "South Korea"
+    ],
+    "countryCode": "JP"
+  },
+  {
+    "id": "q-2026-12-31-03",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Kenya",
+    "imageUrl": "KE",
+    "options": [
+      "Ghana",
+      "Uganda",
+      "Nigeria",
+      "Kenya"
+    ],
+    "countryCode": "KE"
+  },
+  {
+    "id": "q-2026-12-31-04",
+    "type": "capital",
+    "question": "Where is the capital of Australia?",
+    "correctAnswer": "Canberra",
+    "countryCode": "AU",
+    "imageUrl": "AU",
+    "mapCoordinates": {
+      "lat": -35.27,
+      "lng": 149.13
+    },
+    "options": []
+  },
+  {
+    "id": "q-2026-12-31-05",
+    "type": "capital",
+    "question": "Where is the capital of Norway?",
+    "correctAnswer": "Oslo",
+    "countryCode": "NO",
+    "imageUrl": "NO",
+    "mapCoordinates": {
+      "lat": 59.92,
+      "lng": 10.75
+    },
+    "options": []
+  },
+  {
+    "id": "q-2026-12-31-06",
+    "type": "capital",
+    "question": "Where is the capital of New Zealand?",
+    "correctAnswer": "Wellington",
+    "countryCode": "NZ",
+    "imageUrl": "NZ",
+    "mapCoordinates": {
+      "lat": -41.3,
+      "lng": 174.78
+    },
+    "options": []
+  },
+  {
+    "id": "q-2026-12-31-07",
+    "type": "map",
+    "question": "Locate the ancient city of Petra on the map.",
+    "correctAnswer": "Petra",
+    "countryCode": "JO",
+    "imageUrl": "JO",
+    "mapCoordinates": {
+      "lat": 30.3285,
+      "lng": 35.4444
+    },
+    "options": []
+  },
+  {
+    "id": "q-2026-12-31-08",
+    "type": "map",
+    "question": "Locate Machu Picchu on the map.",
+    "correctAnswer": "Machu Picchu",
+    "countryCode": "PE",
+    "imageUrl": "PE",
+    "mapCoordinates": {
+      "lat": -13.1631,
+      "lng": -72.545
+    },
+    "options": []
+  },
+  {
+    "id": "q-2026-12-31-09",
+    "type": "map",
+    "question": "Locate the Taj Mahal on the map.",
+    "correctAnswer": "Taj Mahal",
+    "countryCode": "IN",
+    "imageUrl": "IN",
+    "mapCoordinates": {
+      "lat": 27.1751,
+      "lng": 78.0421
+    },
+    "options": []
+  },
+  {
+    "id": "q-2026-12-31-10",
+    "type": "map",
+    "question": "Locate the Great Pyramids of Giza on the map.",
+    "correctAnswer": "Giza Pyramids",
+    "countryCode": "EG",
+    "imageUrl": "EG",
+    "mapCoordinates": {
+      "lat": 29.9792,
+      "lng": 31.1342
+    },
+    "options": []
+  }
+]
