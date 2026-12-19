@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-IL-0",
+    "type": "map",
+    "question": "Where is Israel located?",
+    "correctAnswer": "Israel",
+    "options": [],
+    "countryCode": "IL",
+    "imageUrl": "IL",
+    "mapCoordinates": {
+      "lat": 31.0461,
+      "lng": 34.8516
+    }
+  },
+  {
+    "id": "flag-TR-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Turkey",
+    "options": [
+      "Botswana",
+      "Turkey",
+      "Ivory Coast",
+      "Vietnam"
+    ],
+    "countryCode": "TR",
+    "imageUrl": "TR"
+  },
+  {
+    "id": "capital-MX-2",
+    "type": "capital",
+    "question": "Where is the capital of Mexico?",
+    "correctAnswer": "Mexico City",
+    "options": [],
+    "countryCode": "MX",
+    "mapCoordinates": {
+      "lat": 19.43,
+      "lng": -99.13
+    }
+  },
+  {
+    "id": "map-ID-3",
+    "type": "map",
+    "question": "Where is Indonesia located?",
+    "correctAnswer": "Indonesia",
+    "options": [],
+    "countryCode": "ID",
+    "imageUrl": "ID",
+    "mapCoordinates": {
+      "lat": -0.7893,
+      "lng": 113.9213
+    }
+  },
+  {
+    "id": "flag-CH-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Switzerland",
+    "options": [
+      "Democratic Republic of the Congo",
+      "Switzerland",
+      "Papua New Guinea",
+      "Saudi Arabia"
+    ],
+    "countryCode": "CH",
+    "imageUrl": "CH"
+  },
+  {
+    "id": "map-MW-5",
+    "type": "map",
+    "question": "Where is Malawi located?",
+    "correctAnswer": "Malawi",
+    "options": [],
+    "countryCode": "MW",
+    "imageUrl": "MW",
+    "mapCoordinates": {
+      "lat": -13.2543,
+      "lng": 34.3015
+    }
+  },
+  {
+    "id": "capital-UA-6",
+    "type": "capital",
+    "question": "Where is the capital of Ukraine?",
+    "correctAnswer": "Kyiv",
+    "options": [],
+    "countryCode": "UA",
+    "mapCoordinates": {
+      "lat": 50.43,
+      "lng": 30.52
+    }
+  },
+  {
+    "id": "map-NP-7",
+    "type": "map",
+    "question": "Where is Nepal located?",
+    "correctAnswer": "Nepal",
+    "options": [],
+    "countryCode": "NP",
+    "imageUrl": "NP",
+    "mapCoordinates": {
+      "lat": 28.3949,
+      "lng": 84.124
+    }
+  },
+  {
+    "id": "flag-SN-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Senegal",
+    "options": [
+      "Cuba",
+      "Somalia",
+      "Italy",
+      "Senegal"
+    ],
+    "countryCode": "SN",
+    "imageUrl": "SN"
+  },
+  {
+    "id": "capital-QA-9",
+    "type": "capital",
+    "question": "Where is the capital of Qatar?",
+    "correctAnswer": "Doha",
+    "options": [],
+    "countryCode": "QA",
+    "mapCoordinates": {
+      "lat": 25.28,
+      "lng": 51.53
+    }
+  }
+]
