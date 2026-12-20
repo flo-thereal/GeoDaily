@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-LA-0",
+    "type": "map",
+    "question": "Where is Laos located?",
+    "correctAnswer": "Laos",
+    "options": [],
+    "countryCode": "LA",
+    "imageUrl": "LA",
+    "mapCoordinates": {
+      "lat": 19.8523,
+      "lng": 102.4955
+    }
+  },
+  {
+    "id": "flag-MR-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Mauritania",
+    "options": [
+      "Gambia",
+      "Czechia",
+      "Mauritania",
+      "Solomon Islands"
+    ],
+    "countryCode": "MR",
+    "imageUrl": "MR"
+  },
+  {
+    "id": "capital-PT-2",
+    "type": "capital",
+    "question": "Where is the capital of Portugal?",
+    "correctAnswer": "Lisbon",
+    "options": [],
+    "countryCode": "PT",
+    "mapCoordinates": {
+      "lat": 38.72,
+      "lng": -9.13
+    }
+  },
+  {
+    "id": "map-RO-3",
+    "type": "map",
+    "question": "Where is Romania located?",
+    "correctAnswer": "Romania",
+    "options": [],
+    "countryCode": "RO",
+    "imageUrl": "RO",
+    "mapCoordinates": {
+      "lat": 45.9432,
+      "lng": 24.9668
+    }
+  },
+  {
+    "id": "flag-DK-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Denmark",
+    "options": [
+      "Denmark",
+      "Sudan",
+      "Malta",
+      "Cambodia"
+    ],
+    "countryCode": "DK",
+    "imageUrl": "DK"
+  },
+  {
+    "id": "map-WS-5",
+    "type": "map",
+    "question": "Where is Samoa located?",
+    "correctAnswer": "Samoa",
+    "options": [],
+    "countryCode": "WS",
+    "imageUrl": "WS",
+    "mapCoordinates": {
+      "lat": -13.759,
+      "lng": -172.1046
+    }
+  },
+  {
+    "id": "capital-ES-6",
+    "type": "capital",
+    "question": "Where is the capital of Spain?",
+    "correctAnswer": "Madrid",
+    "options": [],
+    "countryCode": "ES",
+    "mapCoordinates": {
+      "lat": 40.4,
+      "lng": -3.68
+    }
+  },
+  {
+    "id": "map-TM-7",
+    "type": "map",
+    "question": "Where is Turkmenistan located?",
+    "correctAnswer": "Turkmenistan",
+    "options": [],
+    "countryCode": "TM",
+    "imageUrl": "TM",
+    "mapCoordinates": {
+      "lat": 38.9697,
+      "lng": 59.5563
+    }
+  },
+  {
+    "id": "flag-GQ-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Equatorial Guinea",
+    "options": [
+      "Somalia",
+      "Liechtenstein",
+      "Latvia",
+      "Equatorial Guinea"
+    ],
+    "countryCode": "GQ",
+    "imageUrl": "GQ"
+  },
+  {
+    "id": "capital-BD-9",
+    "type": "capital",
+    "question": "Where is the capital of Bangladesh?",
+    "correctAnswer": "Dhaka",
+    "options": [],
+    "countryCode": "BD",
+    "mapCoordinates": {
+      "lat": 23.72,
+      "lng": 90.4
+    }
+  }
+]
