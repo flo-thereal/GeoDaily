@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-LU-0",
+    "type": "map",
+    "question": "Where is Luxembourg located?",
+    "correctAnswer": "Luxembourg",
+    "options": [],
+    "countryCode": "LU",
+    "imageUrl": "LU",
+    "mapCoordinates": {
+      "lat": 49.8153,
+      "lng": 6.1296
+    }
+  },
+  {
+    "id": "flag-KW-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Kuwait",
+    "options": [
+      "Switzerland",
+      "Kazakhstan",
+      "Bahamas",
+      "Kuwait"
+    ],
+    "countryCode": "KW",
+    "imageUrl": "KW"
+  },
+  {
+    "id": "capital-ML-2",
+    "type": "capital",
+    "question": "Where is the capital of Mali?",
+    "correctAnswer": "Bamako",
+    "options": [],
+    "countryCode": "ML",
+    "mapCoordinates": {
+      "lat": 12.65,
+      "lng": -8
+    }
+  },
+  {
+    "id": "map-SI-3",
+    "type": "map",
+    "question": "Where is Slovenia located?",
+    "correctAnswer": "Slovenia",
+    "options": [],
+    "countryCode": "SI",
+    "imageUrl": "SI",
+    "mapCoordinates": {
+      "lat": 46.1512,
+      "lng": 14.9955
+    }
+  },
+  {
+    "id": "flag-GT-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Guatemala",
+    "options": [
+      "Finland",
+      "Guatemala",
+      "Vanuatu",
+      "Myanmar"
+    ],
+    "countryCode": "GT",
+    "imageUrl": "GT"
+  },
+  {
+    "id": "map-SL-5",
+    "type": "map",
+    "question": "Where is Sierra Leone located?",
+    "correctAnswer": "Sierra Leone",
+    "options": [],
+    "countryCode": "SL",
+    "imageUrl": "SL",
+    "mapCoordinates": {
+      "lat": 8.4606,
+      "lng": -11.7799
+    }
+  },
+  {
+    "id": "capital-CD-6",
+    "type": "capital",
+    "question": "Where is the capital of Democratic Republic of the Congo?",
+    "correctAnswer": "Kinshasa",
+    "options": [],
+    "countryCode": "CD",
+    "mapCoordinates": {
+      "lat": -4.32,
+      "lng": 15.3
+    }
+  },
+  {
+    "id": "map-PS-7",
+    "type": "map",
+    "question": "Where is Palestine located?",
+    "correctAnswer": "Palestine",
+    "options": [],
+    "countryCode": "PS",
+    "imageUrl": "PS",
+    "mapCoordinates": {
+      "lat": 31.9454,
+      "lng": 35.2338
+    }
+  },
+  {
+    "id": "flag-BE-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Belgium",
+    "options": [
+      "Bangladesh",
+      "Italy",
+      "Dominica",
+      "Belgium"
+    ],
+    "countryCode": "BE",
+    "imageUrl": "BE"
+  },
+  {
+    "id": "capital-KZ-9",
+    "type": "capital",
+    "question": "Where is the capital of Kazakhstan?",
+    "correctAnswer": "Astana",
+    "options": [],
+    "countryCode": "KZ",
+    "mapCoordinates": {
+      "lat": 51.16,
+      "lng": 71.45
+    }
+  }
+]
