@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-AZ-0",
+    "type": "map",
+    "question": "Where is Azerbaijan located?",
+    "correctAnswer": "Azerbaijan",
+    "options": [],
+    "countryCode": "AZ",
+    "imageUrl": "AZ",
+    "mapCoordinates": {
+      "lat": 40.1431,
+      "lng": 47.5769
+    }
+  },
+  {
+    "id": "flag-SO-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Somalia",
+    "options": [
+      "Argentina",
+      "Zimbabwe",
+      "Egypt",
+      "Somalia"
+    ],
+    "countryCode": "SO",
+    "imageUrl": "SO"
+  },
+  {
+    "id": "capital-XK-2",
+    "type": "capital",
+    "question": "Where is the capital of Kosovo?",
+    "correctAnswer": "Pristina",
+    "options": [],
+    "countryCode": "XK",
+    "mapCoordinates": {
+      "lat": 42.6629,
+      "lng": 21.1655
+    }
+  },
+  {
+    "id": "map-ER-3",
+    "type": "map",
+    "question": "Where is Eritrea located?",
+    "correctAnswer": "Eritrea",
+    "options": [],
+    "countryCode": "ER",
+    "imageUrl": "ER",
+    "mapCoordinates": {
+      "lat": 15.1794,
+      "lng": 39.7823
+    }
+  },
+  {
+    "id": "flag-MU-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Mauritius",
+    "options": [
+      "Myanmar",
+      "Equatorial Guinea",
+      "Mauritius",
+      "Bulgaria"
+    ],
+    "countryCode": "MU",
+    "imageUrl": "MU"
+  },
+  {
+    "id": "map-VE-5",
+    "type": "map",
+    "question": "Where is Venezuela located?",
+    "correctAnswer": "Venezuela",
+    "options": [],
+    "countryCode": "VE",
+    "imageUrl": "VE",
+    "mapCoordinates": {
+      "lat": 6.4238,
+      "lng": -66.5897
+    }
+  },
+  {
+    "id": "capital-KI-6",
+    "type": "capital",
+    "question": "Where is the capital of Kiribati?",
+    "correctAnswer": "Tarawa",
+    "options": [],
+    "countryCode": "KI",
+    "mapCoordinates": {
+      "lat": 1.33,
+      "lng": 172.98
+    }
+  },
+  {
+    "id": "map-KN-7",
+    "type": "map",
+    "question": "Where is Saint Kitts and Nevis located?",
+    "correctAnswer": "Saint Kitts and Nevis",
+    "options": [],
+    "countryCode": "KN",
+    "imageUrl": "KN",
+    "mapCoordinates": {
+      "lat": 17.2978,
+      "lng": -62.6304
+    }
+  },
+  {
+    "id": "flag-HN-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Honduras",
+    "options": [
+      "Honduras",
+      "Eswatini",
+      "Mexico",
+      "Algeria"
+    ],
+    "countryCode": "HN",
+    "imageUrl": "HN"
+  },
+  {
+    "id": "capital-BO-9",
+    "type": "capital",
+    "question": "Where is the capital of Bolivia?",
+    "correctAnswer": "La Paz",
+    "options": [],
+    "countryCode": "BO",
+    "mapCoordinates": {
+      "lat": -19.02,
+      "lng": -65.26
+    }
+  }
+]
