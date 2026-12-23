@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-MV-0",
+    "type": "map",
+    "question": "Where is Maldives located?",
+    "correctAnswer": "Maldives",
+    "options": [],
+    "countryCode": "MV",
+    "imageUrl": "MV",
+    "mapCoordinates": {
+      "lat": 3.8523,
+      "lng": 73.5307
+    }
+  },
+  {
+    "id": "flag-JM-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Jamaica",
+    "options": [
+      "Australia",
+      "Namibia",
+      "Jamaica",
+      "Italy"
+    ],
+    "countryCode": "JM",
+    "imageUrl": "JM"
+  },
+  {
+    "id": "capital-BB-2",
+    "type": "capital",
+    "question": "Where is the capital of Barbados?",
+    "correctAnswer": "Bridgetown",
+    "options": [],
+    "countryCode": "BB",
+    "mapCoordinates": {
+      "lat": 13.1,
+      "lng": -59.62
+    }
+  },
+  {
+    "id": "map-MN-3",
+    "type": "map",
+    "question": "Where is Mongolia located?",
+    "correctAnswer": "Mongolia",
+    "options": [],
+    "countryCode": "MN",
+    "imageUrl": "MN",
+    "mapCoordinates": {
+      "lat": 46.8625,
+      "lng": 103.8467
+    }
+  },
+  {
+    "id": "flag-NA-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Namibia",
+    "options": [
+      "Mexico",
+      "Syria",
+      "Namibia",
+      "Venezuela"
+    ],
+    "countryCode": "NA",
+    "imageUrl": "NA"
+  },
+  {
+    "id": "map-TG-5",
+    "type": "map",
+    "question": "Where is Togo located?",
+    "correctAnswer": "Togo",
+    "options": [],
+    "countryCode": "TG",
+    "imageUrl": "TG",
+    "mapCoordinates": {
+      "lat": 6.1256,
+      "lng": 1.2317
+    }
+  },
+  {
+    "id": "capital-BS-6",
+    "type": "capital",
+    "question": "Where is the capital of Bahamas?",
+    "correctAnswer": "Nassau",
+    "options": [],
+    "countryCode": "BS",
+    "mapCoordinates": {
+      "lat": 25.08,
+      "lng": -77.35
+    }
+  },
+  {
+    "id": "map-LV-7",
+    "type": "map",
+    "question": "Where is Latvia located?",
+    "correctAnswer": "Latvia",
+    "options": [],
+    "countryCode": "LV",
+    "imageUrl": "LV",
+    "mapCoordinates": {
+      "lat": 56.8796,
+      "lng": 24.6032
+    }
+  },
+  {
+    "id": "flag-MC-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Monaco",
+    "options": [
+      "Bahamas",
+      "Monaco",
+      "Maldives",
+      "Burundi"
+    ],
+    "countryCode": "MC",
+    "imageUrl": "MC"
+  },
+  {
+    "id": "capital-MM-9",
+    "type": "capital",
+    "question": "Where is the capital of Myanmar?",
+    "correctAnswer": "Naypyidaw",
+    "options": [],
+    "countryCode": "MM",
+    "mapCoordinates": {
+      "lat": 19.76,
+      "lng": 96.07
+    }
+  }
+]
