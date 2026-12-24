@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-VC-0",
+    "type": "map",
+    "question": "Where is Saint Vincent and the Grenadines located?",
+    "correctAnswer": "Saint Vincent and the Grenadines",
+    "options": [],
+    "countryCode": "VC",
+    "imageUrl": "VC",
+    "mapCoordinates": {
+      "lat": 12.9843,
+      "lng": -61.2872
+    }
+  },
+  {
+    "id": "flag-LT-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Lithuania",
+    "options": [
+      "Micronesia",
+      "Palestine",
+      "Croatia",
+      "Lithuania"
+    ],
+    "countryCode": "LT",
+    "imageUrl": "LT"
+  },
+  {
+    "id": "capital-UZ-2",
+    "type": "capital",
+    "question": "Where is the capital of Uzbekistan?",
+    "correctAnswer": "Tashkent",
+    "options": [],
+    "countryCode": "UZ",
+    "mapCoordinates": {
+      "lat": 41.32,
+      "lng": 69.25
+    }
+  },
+  {
+    "id": "map-ZW-3",
+    "type": "map",
+    "question": "Where is Zimbabwe located?",
+    "correctAnswer": "Zimbabwe",
+    "options": [],
+    "countryCode": "ZW",
+    "imageUrl": "ZW",
+    "mapCoordinates": {
+      "lat": -19.0154,
+      "lng": 29.1549
+    }
+  },
+  {
+    "id": "flag-BH-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Bahrain",
+    "options": [
+      "Bahrain",
+      "Monaco",
+      "Palestine",
+      "Iran"
+    ],
+    "countryCode": "BH",
+    "imageUrl": "BH"
+  },
+  {
+    "id": "map-AF-5",
+    "type": "map",
+    "question": "Where is Afghanistan located?",
+    "correctAnswer": "Afghanistan",
+    "options": [],
+    "countryCode": "AF",
+    "imageUrl": "AF",
+    "mapCoordinates": {
+      "lat": 33.9391,
+      "lng": 67.2994
+    }
+  },
+  {
+    "id": "capital-ZA-6",
+    "type": "capital",
+    "question": "Where is the capital of South Africa?",
+    "correctAnswer": "Pretoria",
+    "options": [],
+    "countryCode": "ZA",
+    "mapCoordinates": {
+      "lat": -25.7,
+      "lng": 28.22
+    }
+  },
+  {
+    "id": "map-DJ-7",
+    "type": "map",
+    "question": "Where is Djibouti located?",
+    "correctAnswer": "Djibouti",
+    "options": [],
+    "countryCode": "DJ",
+    "imageUrl": "DJ",
+    "mapCoordinates": {
+      "lat": 11.8254,
+      "lng": 42.5905
+    }
+  },
+  {
+    "id": "flag-TL-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Timor-Leste",
+    "options": [
+      "Afghanistan",
+      "Norway",
+      "Timor-Leste",
+      "Cape Verde"
+    ],
+    "countryCode": "TL",
+    "imageUrl": "TL"
+  },
+  {
+    "id": "capital-KM-9",
+    "type": "capital",
+    "question": "Where is the capital of Comoros?",
+    "correctAnswer": "Moroni",
+    "options": [],
+    "countryCode": "KM",
+    "mapCoordinates": {
+      "lat": -11.7,
+      "lng": 43.23
+    }
+  }
+]
