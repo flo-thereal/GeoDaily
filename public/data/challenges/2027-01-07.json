@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-ME-0",
+    "type": "map",
+    "question": "Where is Montenegro located?",
+    "correctAnswer": "Montenegro",
+    "options": [],
+    "countryCode": "ME",
+    "imageUrl": "ME",
+    "mapCoordinates": {
+      "lat": 42.7087,
+      "lng": 19.3744
+    }
+  },
+  {
+    "id": "flag-NR-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Nauru",
+    "options": [
+      "Somalia",
+      "Nauru",
+      "Saudi Arabia",
+      "Montenegro"
+    ],
+    "countryCode": "NR",
+    "imageUrl": "NR"
+  },
+  {
+    "id": "capital-BY-2",
+    "type": "capital",
+    "question": "Where is the capital of Belarus?",
+    "correctAnswer": "Minsk",
+    "options": [],
+    "countryCode": "BY",
+    "mapCoordinates": {
+      "lat": 53.9,
+      "lng": 27.57
+    }
+  },
+  {
+    "id": "map-BZ-3",
+    "type": "map",
+    "question": "Where is Belize located?",
+    "correctAnswer": "Belize",
+    "options": [],
+    "countryCode": "BZ",
+    "imageUrl": "BZ",
+    "mapCoordinates": {
+      "lat": 17.1899,
+      "lng": -88.7979
+    }
+  },
+  {
+    "id": "flag-BW-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Botswana",
+    "options": [
+      "Liberia",
+      "Suriname",
+      "Botswana",
+      "Nicaragua"
+    ],
+    "countryCode": "BW",
+    "imageUrl": "BW"
+  },
+  {
+    "id": "map-SR-5",
+    "type": "map",
+    "question": "Where is Suriname located?",
+    "correctAnswer": "Suriname",
+    "options": [],
+    "countryCode": "SR",
+    "imageUrl": "SR",
+    "mapCoordinates": {
+      "lat": 3.8194,
+      "lng": -56.0277
+    }
+  },
+  {
+    "id": "capital-LY-6",
+    "type": "capital",
+    "question": "Where is the capital of Libya?",
+    "correctAnswer": "Tripoli",
+    "options": [],
+    "countryCode": "LY",
+    "mapCoordinates": {
+      "lat": 32.88,
+      "lng": 13.17
+    }
+  },
+  {
+    "id": "map-SY-7",
+    "type": "map",
+    "question": "Where is Syria located?",
+    "correctAnswer": "Syria",
+    "options": [],
+    "countryCode": "SY",
+    "imageUrl": "SY",
+    "mapCoordinates": {
+      "lat": 34.8021,
+      "lng": 38.9968
+    }
+  },
+  {
+    "id": "flag-KR-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "South Korea",
+    "options": [
+      "Argentina",
+      "China",
+      "North Korea",
+      "South Korea"
+    ],
+    "countryCode": "KR",
+    "imageUrl": "KR"
+  },
+  {
+    "id": "capital-GE-9",
+    "type": "capital",
+    "question": "Where is the capital of Georgia?",
+    "correctAnswer": "Tbilisi",
+    "options": [],
+    "countryCode": "GE",
+    "mapCoordinates": {
+      "lat": 41.68,
+      "lng": 44.83
+    }
+  }
+]
