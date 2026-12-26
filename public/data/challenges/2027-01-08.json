@@ -1,0 +1,135 @@
+[
+  {
+    "id": "q1",
+    "type": "map",
+    "question": "Where is the ancient mountaintop citadel of Machu Picchu located?",
+    "correctAnswer": "Peru",
+    "countryCode": "PE",
+    "imageUrl": "PE",
+    "mapCoordinates": {
+      "lat": -13.1631,
+      "lng": -72.545
+    },
+    "options": []
+  },
+  {
+    "id": "q2",
+    "type": "map",
+    "question": "Locate the ancient city of Petra, famous for its rock-cut architecture.",
+    "correctAnswer": "Jordan",
+    "countryCode": "JO",
+    "imageUrl": "JO",
+    "mapCoordinates": {
+      "lat": 30.3285,
+      "lng": 35.4444
+    },
+    "options": []
+  },
+  {
+    "id": "q3",
+    "type": "map",
+    "question": "Find the historic island fortress and capital city of Valletta.",
+    "correctAnswer": "Malta",
+    "countryCode": "MT",
+    "imageUrl": "MT",
+    "mapCoordinates": {
+      "lat": 35.8989,
+      "lng": 14.5146
+    },
+    "options": []
+  },
+  {
+    "id": "q4",
+    "type": "map",
+    "question": "Locate the iconic Victoria Falls along the Zambezi River.",
+    "correctAnswer": "Zambia",
+    "countryCode": "ZM",
+    "imageUrl": "ZM",
+    "mapCoordinates": {
+      "lat": -17.9243,
+      "lng": 25.8572
+    },
+    "options": []
+  },
+  {
+    "id": "q5",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Japan",
+    "imageUrl": "JP",
+    "options": [
+      "South Korea",
+      "Palau",
+      "Bangladesh",
+      "Japan"
+    ],
+    "countryCode": "JP"
+  },
+  {
+    "id": "q6",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Brazil",
+    "imageUrl": "BR",
+    "options": [
+      "Colombia",
+      "Brazil",
+      "Argentina",
+      "Portugal"
+    ],
+    "countryCode": "BR"
+  },
+  {
+    "id": "q7",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Canada",
+    "imageUrl": "CA",
+    "options": [
+      "Switzerland",
+      "Lebanon",
+      "Peru",
+      "Canada"
+    ],
+    "countryCode": "CA"
+  },
+  {
+    "id": "q8",
+    "type": "capital",
+    "question": "Where is the capital of Kenya?",
+    "correctAnswer": "Nairobi",
+    "countryCode": "KE",
+    "imageUrl": "KE",
+    "mapCoordinates": {
+      "lat": -1.28,
+      "lng": 36.82
+    },
+    "options": []
+  },
+  {
+    "id": "q9",
+    "type": "capital",
+    "question": "Where is the capital of Vietnam?",
+    "correctAnswer": "Hanoi",
+    "countryCode": "VN",
+    "imageUrl": "VN",
+    "mapCoordinates": {
+      "lat": 21.03,
+      "lng": 105.85
+    },
+    "options": []
+  },
+  {
+    "id": "q10",
+    "type": "capital",
+    "question": "Where is the capital of New Zealand?",
+    "correctAnswer": "Wellington",
+    "countryCode": "NZ",
+    "imageUrl": "NZ",
+    "mapCoordinates": {
+      "lat": -41.3,
+      "lng": 174.78
+    },
+    "options": []
+  }
+]
