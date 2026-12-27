@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-NI-0",
+    "type": "map",
+    "question": "Where is Nicaragua located?",
+    "correctAnswer": "Nicaragua",
+    "options": [],
+    "countryCode": "NI",
+    "imageUrl": "NI",
+    "mapCoordinates": {
+      "lat": 12.8654,
+      "lng": -85.2072
+    }
+  },
+  {
+    "id": "flag-NO-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Norway",
+    "options": [
+      "Moldova",
+      "South Africa",
+      "Norway",
+      "Israel"
+    ],
+    "countryCode": "NO",
+    "imageUrl": "NO"
+  },
+  {
+    "id": "capital-KP-2",
+    "type": "capital",
+    "question": "Where is the capital of North Korea?",
+    "correctAnswer": "Pyongyang",
+    "options": [],
+    "countryCode": "KP",
+    "mapCoordinates": {
+      "lat": 39.02,
+      "lng": 125.75
+    }
+  },
+  {
+    "id": "map-TD-3",
+    "type": "map",
+    "question": "Where is Chad located?",
+    "correctAnswer": "Chad",
+    "options": [],
+    "countryCode": "TD",
+    "imageUrl": "TD",
+    "mapCoordinates": {
+      "lat": 15.473,
+      "lng": 18.7322
+    }
+  },
+  {
+    "id": "flag-GA-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Gabon",
+    "options": [
+      "Colombia",
+      "Kosovo",
+      "Australia",
+      "Gabon"
+    ],
+    "countryCode": "GA",
+    "imageUrl": "GA"
+  },
+  {
+    "id": "map-RU-5",
+    "type": "map",
+    "question": "Where is Russia located?",
+    "correctAnswer": "Russia",
+    "options": [],
+    "countryCode": "RU",
+    "imageUrl": "RU",
+    "mapCoordinates": {
+      "lat": 61.524,
+      "lng": 105.3188
+    }
+  },
+  {
+    "id": "capital-CR-6",
+    "type": "capital",
+    "question": "Where is the capital of Costa Rica?",
+    "correctAnswer": "San José",
+    "options": [],
+    "countryCode": "CR",
+    "mapCoordinates": {
+      "lat": 9.93,
+      "lng": -84.09
+    }
+  },
+  {
+    "id": "map-TN-7",
+    "type": "map",
+    "question": "Where is Tunisia located?",
+    "correctAnswer": "Tunisia",
+    "options": [],
+    "countryCode": "TN",
+    "imageUrl": "TN",
+    "mapCoordinates": {
+      "lat": 33.8869,
+      "lng": 9.5375
+    }
+  },
+  {
+    "id": "flag-MH-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Marshall Islands",
+    "options": [
+      "Malawi",
+      "Marshall Islands",
+      "Cameroon",
+      "Palau"
+    ],
+    "countryCode": "MH",
+    "imageUrl": "MH"
+  },
+  {
+    "id": "capital-RS-9",
+    "type": "capital",
+    "question": "Where is the capital of Serbia?",
+    "correctAnswer": "Belgrade",
+    "options": [],
+    "countryCode": "RS",
+    "mapCoordinates": {
+      "lat": 44.83,
+      "lng": 20.5
+    }
+  }
+]
