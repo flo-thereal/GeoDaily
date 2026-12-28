@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-CO-0",
+    "type": "map",
+    "question": "Where is Colombia located?",
+    "correctAnswer": "Colombia",
+    "options": [],
+    "countryCode": "CO",
+    "imageUrl": "CO",
+    "mapCoordinates": {
+      "lat": 4.5709,
+      "lng": -74.2973
+    }
+  },
+  {
+    "id": "flag-SA-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Saudi Arabia",
+    "options": [
+      "Libya",
+      "Saudi Arabia",
+      "Slovakia",
+      "Slovenia"
+    ],
+    "countryCode": "SA",
+    "imageUrl": "SA"
+  },
+  {
+    "id": "capital-BD-2",
+    "type": "capital",
+    "question": "Where is the capital of Bangladesh?",
+    "correctAnswer": "Dhaka",
+    "options": [],
+    "countryCode": "BD",
+    "mapCoordinates": {
+      "lat": 23.72,
+      "lng": 90.4
+    }
+  },
+  {
+    "id": "map-GQ-3",
+    "type": "map",
+    "question": "Where is Equatorial Guinea located?",
+    "correctAnswer": "Equatorial Guinea",
+    "options": [],
+    "countryCode": "GQ",
+    "imageUrl": "GQ",
+    "mapCoordinates": {
+      "lat": 1.6508,
+      "lng": 10.2679
+    }
+  },
+  {
+    "id": "flag-ID-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Indonesia",
+    "options": [
+      "Palau",
+      "Sierra Leone",
+      "Indonesia",
+      "South Korea"
+    ],
+    "countryCode": "ID",
+    "imageUrl": "ID"
+  },
+  {
+    "id": "map-SM-5",
+    "type": "map",
+    "question": "Where is San Marino located?",
+    "correctAnswer": "San Marino",
+    "options": [],
+    "countryCode": "SM",
+    "imageUrl": "SM",
+    "mapCoordinates": {
+      "lat": 43.9424,
+      "lng": 12.4578
+    }
+  },
+  {
+    "id": "capital-KH-6",
+    "type": "capital",
+    "question": "Where is the capital of Cambodia?",
+    "correctAnswer": "Phnom Penh",
+    "options": [],
+    "countryCode": "KH",
+    "mapCoordinates": {
+      "lat": 11.55,
+      "lng": 104.92
+    }
+  },
+  {
+    "id": "map-WS-7",
+    "type": "map",
+    "question": "Where is Samoa located?",
+    "correctAnswer": "Samoa",
+    "options": [],
+    "countryCode": "WS",
+    "imageUrl": "WS",
+    "mapCoordinates": {
+      "lat": -13.759,
+      "lng": -172.1046
+    }
+  },
+  {
+    "id": "flag-LI-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Liechtenstein",
+    "options": [
+      "Liechtenstein",
+      "Vanuatu",
+      "Pakistan",
+      "Tajikistan"
+    ],
+    "countryCode": "LI",
+    "imageUrl": "LI"
+  },
+  {
+    "id": "capital-LC-9",
+    "type": "capital",
+    "question": "Where is the capital of Saint Lucia?",
+    "correctAnswer": "Castries",
+    "options": [],
+    "countryCode": "LC",
+    "mapCoordinates": {
+      "lat": 14,
+      "lng": -61
+    }
+  }
+]
