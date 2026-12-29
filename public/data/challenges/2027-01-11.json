@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-HT-0",
+    "type": "map",
+    "question": "Where is Haiti located?",
+    "correctAnswer": "Haiti",
+    "options": [],
+    "countryCode": "HT",
+    "imageUrl": "HT",
+    "mapCoordinates": {
+      "lat": 18.9712,
+      "lng": -72.2852
+    }
+  },
+  {
+    "id": "flag-TT-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Trinidad and Tobago",
+    "options": [
+      "Trinidad and Tobago",
+      "Taiwan",
+      "Romania",
+      "Kenya"
+    ],
+    "countryCode": "TT",
+    "imageUrl": "TT"
+  },
+  {
+    "id": "capital-TH-2",
+    "type": "capital",
+    "question": "Where is the capital of Thailand?",
+    "correctAnswer": "Bangkok",
+    "options": [],
+    "countryCode": "TH",
+    "mapCoordinates": {
+      "lat": 13.75,
+      "lng": 100.52
+    }
+  },
+  {
+    "id": "map-TZ-3",
+    "type": "map",
+    "question": "Where is Tanzania located?",
+    "correctAnswer": "Tanzania",
+    "options": [],
+    "countryCode": "TZ",
+    "imageUrl": "TZ",
+    "mapCoordinates": {
+      "lat": -6.369,
+      "lng": 34.8888
+    }
+  },
+  {
+    "id": "flag-NE-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Niger",
+    "options": [
+      "Kuwait",
+      "North Korea",
+      "Qatar",
+      "Niger"
+    ],
+    "countryCode": "NE",
+    "imageUrl": "NE"
+  },
+  {
+    "id": "map-DK-5",
+    "type": "map",
+    "question": "Where is Denmark located?",
+    "correctAnswer": "Denmark",
+    "options": [],
+    "countryCode": "DK",
+    "imageUrl": "DK",
+    "mapCoordinates": {
+      "lat": 56.2639,
+      "lng": 9.5018
+    }
+  },
+  {
+    "id": "capital-CD-6",
+    "type": "capital",
+    "question": "Where is the capital of Democratic Republic of the Congo?",
+    "correctAnswer": "Kinshasa",
+    "options": [],
+    "countryCode": "CD",
+    "mapCoordinates": {
+      "lat": -4.32,
+      "lng": 15.3
+    }
+  },
+  {
+    "id": "map-PA-7",
+    "type": "map",
+    "question": "Where is Panama located?",
+    "correctAnswer": "Panama",
+    "options": [],
+    "countryCode": "PA",
+    "imageUrl": "PA",
+    "mapCoordinates": {
+      "lat": 8.7832,
+      "lng": -80.7744
+    }
+  },
+  {
+    "id": "flag-TW-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Taiwan",
+    "options": [
+      "Andorra",
+      "Ghana",
+      "Tonga",
+      "Taiwan"
+    ],
+    "countryCode": "TW",
+    "imageUrl": "TW"
+  },
+  {
+    "id": "capital-LB-9",
+    "type": "capital",
+    "question": "Where is the capital of Lebanon?",
+    "correctAnswer": "Beirut",
+    "options": [],
+    "countryCode": "LB",
+    "mapCoordinates": {
+      "lat": 33.87,
+      "lng": 35.5
+    }
+  }
+]
