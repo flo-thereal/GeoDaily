@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-SS-0",
+    "type": "map",
+    "question": "Where is South Sudan located?",
+    "correctAnswer": "South Sudan",
+    "options": [],
+    "countryCode": "SS",
+    "imageUrl": "SS",
+    "mapCoordinates": {
+      "lat": 6.877,
+      "lng": 31.307
+    }
+  },
+  {
+    "id": "flag-FR-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "France",
+    "options": [
+      "Belize",
+      "France",
+      "Iceland",
+      "Barbados"
+    ],
+    "countryCode": "FR",
+    "imageUrl": "FR"
+  },
+  {
+    "id": "capital-EE-2",
+    "type": "capital",
+    "question": "Where is the capital of Estonia?",
+    "correctAnswer": "Tallinn",
+    "options": [],
+    "countryCode": "EE",
+    "mapCoordinates": {
+      "lat": 59.43,
+      "lng": 24.72
+    }
+  },
+  {
+    "id": "map-SV-3",
+    "type": "map",
+    "question": "Where is El Salvador located?",
+    "correctAnswer": "El Salvador",
+    "options": [],
+    "countryCode": "SV",
+    "imageUrl": "SV",
+    "mapCoordinates": {
+      "lat": 13.7942,
+      "lng": -88.8965
+    }
+  },
+  {
+    "id": "flag-GT-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Guatemala",
+    "options": [
+      "Equatorial Guinea",
+      "Samoa",
+      "Guatemala",
+      "Kyrgyzstan"
+    ],
+    "countryCode": "GT",
+    "imageUrl": "GT"
+  },
+  {
+    "id": "map-KI-5",
+    "type": "map",
+    "question": "Where is Kiribati located?",
+    "correctAnswer": "Kiribati",
+    "options": [],
+    "countryCode": "KI",
+    "imageUrl": "KI",
+    "mapCoordinates": {
+      "lat": -3.3704,
+      "lng": -168.734
+    }
+  },
+  {
+    "id": "capital-BO-6",
+    "type": "capital",
+    "question": "Where is the capital of Bolivia?",
+    "correctAnswer": "La Paz",
+    "options": [],
+    "countryCode": "BO",
+    "mapCoordinates": {
+      "lat": -19.02,
+      "lng": -65.26
+    }
+  },
+  {
+    "id": "map-CY-7",
+    "type": "map",
+    "question": "Where is Cyprus located?",
+    "correctAnswer": "Cyprus",
+    "options": [],
+    "countryCode": "CY",
+    "imageUrl": "CY",
+    "mapCoordinates": {
+      "lat": 34.9249,
+      "lng": 33.4299
+    }
+  },
+  {
+    "id": "flag-GY-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Guyana",
+    "options": [
+      "Iran",
+      "Guyana",
+      "Belize",
+      "Hungary"
+    ],
+    "countryCode": "GY",
+    "imageUrl": "GY"
+  },
+  {
+    "id": "capital-FM-9",
+    "type": "capital",
+    "question": "Where is the capital of Micronesia?",
+    "correctAnswer": "Palikir",
+    "options": [],
+    "countryCode": "FM",
+    "mapCoordinates": {
+      "lat": 6.92,
+      "lng": 158.15
+    }
+  }
+]
