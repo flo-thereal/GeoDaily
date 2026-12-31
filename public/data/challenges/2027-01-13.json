@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-NL-0",
+    "type": "map",
+    "question": "Where is Netherlands located?",
+    "correctAnswer": "Netherlands",
+    "options": [],
+    "countryCode": "NL",
+    "imageUrl": "NL",
+    "mapCoordinates": {
+      "lat": 52.1326,
+      "lng": 5.2913
+    }
+  },
+  {
+    "id": "flag-PW-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Palau",
+    "options": [
+      "Laos",
+      "Tuvalu",
+      "Palau",
+      "Belgium"
+    ],
+    "countryCode": "PW",
+    "imageUrl": "PW"
+  },
+  {
+    "id": "capital-GN-2",
+    "type": "capital",
+    "question": "Where is the capital of Guinea?",
+    "correctAnswer": "Conakry",
+    "options": [],
+    "countryCode": "GN",
+    "mapCoordinates": {
+      "lat": 9.5,
+      "lng": -13.7
+    }
+  },
+  {
+    "id": "map-GR-3",
+    "type": "map",
+    "question": "Where is Greece located?",
+    "correctAnswer": "Greece",
+    "options": [],
+    "countryCode": "GR",
+    "imageUrl": "GR",
+    "mapCoordinates": {
+      "lat": 39.0742,
+      "lng": 21.8243
+    }
+  },
+  {
+    "id": "flag-TV-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Tuvalu",
+    "options": [
+      "Jamaica",
+      "Madagascar",
+      "Tuvalu",
+      "Luxembourg"
+    ],
+    "countryCode": "TV",
+    "imageUrl": "TV"
+  },
+  {
+    "id": "map-IE-5",
+    "type": "map",
+    "question": "Where is Ireland located?",
+    "correctAnswer": "Ireland",
+    "options": [],
+    "countryCode": "IE",
+    "imageUrl": "IE",
+    "mapCoordinates": {
+      "lat": 53.4129,
+      "lng": -8.2439
+    }
+  },
+  {
+    "id": "capital-BI-6",
+    "type": "capital",
+    "question": "Where is the capital of Burundi?",
+    "correctAnswer": "Gitega",
+    "options": [],
+    "countryCode": "BI",
+    "mapCoordinates": {
+      "lat": -3.43,
+      "lng": 29.93
+    }
+  },
+  {
+    "id": "map-SZ-7",
+    "type": "map",
+    "question": "Where is Eswatini located?",
+    "correctAnswer": "Eswatini",
+    "options": [],
+    "countryCode": "SZ",
+    "imageUrl": "SZ",
+    "mapCoordinates": {
+      "lat": -26.5225,
+      "lng": 31.4659
+    }
+  },
+  {
+    "id": "flag-AL-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Albania",
+    "options": [
+      "Serbia",
+      "Paraguay",
+      "Albania",
+      "Azerbaijan"
+    ],
+    "countryCode": "AL",
+    "imageUrl": "AL"
+  },
+  {
+    "id": "capital-CI-9",
+    "type": "capital",
+    "question": "Where is the capital of Ivory Coast?",
+    "correctAnswer": "Yamoussoukro",
+    "options": [],
+    "countryCode": "CI",
+    "mapCoordinates": {
+      "lat": 6.82,
+      "lng": -5.27
+    }
+  }
+]
