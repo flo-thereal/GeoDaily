@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-TO-0",
+    "type": "map",
+    "question": "Where is Tonga located?",
+    "correctAnswer": "Tonga",
+    "options": [],
+    "countryCode": "TO",
+    "imageUrl": "TO",
+    "mapCoordinates": {
+      "lat": -21.1789,
+      "lng": -175.1982
+    }
+  },
+  {
+    "id": "flag-EC-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Ecuador",
+    "options": [
+      "United Kingdom",
+      "Ecuador",
+      "Luxembourg",
+      "Tuvalu"
+    ],
+    "countryCode": "EC",
+    "imageUrl": "EC"
+  },
+  {
+    "id": "capital-FJ-2",
+    "type": "capital",
+    "question": "Where is the capital of Fiji?",
+    "correctAnswer": "Suva",
+    "options": [],
+    "countryCode": "FJ",
+    "mapCoordinates": {
+      "lat": -18.13,
+      "lng": 178.42
+    }
+  },
+  {
+    "id": "map-AG-3",
+    "type": "map",
+    "question": "Where is Antigua and Barbuda located?",
+    "correctAnswer": "Antigua and Barbuda",
+    "options": [],
+    "countryCode": "AG",
+    "imageUrl": "AG",
+    "mapCoordinates": {
+      "lat": 17.0578,
+      "lng": -61.7956
+    }
+  },
+  {
+    "id": "flag-MW-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Malawi",
+    "options": [
+      "Malawi",
+      "Libya",
+      "Algeria",
+      "Egypt"
+    ],
+    "countryCode": "MW",
+    "imageUrl": "MW"
+  },
+  {
+    "id": "map-PT-5",
+    "type": "map",
+    "question": "Where is Portugal located?",
+    "correctAnswer": "Portugal",
+    "options": [],
+    "countryCode": "PT",
+    "imageUrl": "PT",
+    "mapCoordinates": {
+      "lat": 39.3999,
+      "lng": -8.2245
+    }
+  },
+  {
+    "id": "capital-LT-6",
+    "type": "capital",
+    "question": "Where is the capital of Lithuania?",
+    "correctAnswer": "Vilnius",
+    "options": [],
+    "countryCode": "LT",
+    "mapCoordinates": {
+      "lat": 54.68,
+      "lng": 25.32
+    }
+  },
+  {
+    "id": "map-NP-7",
+    "type": "map",
+    "question": "Where is Nepal located?",
+    "correctAnswer": "Nepal",
+    "options": [],
+    "countryCode": "NP",
+    "imageUrl": "NP",
+    "mapCoordinates": {
+      "lat": 28.3949,
+      "lng": 84.124
+    }
+  },
+  {
+    "id": "flag-ST-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "São Tomé and Príncipe",
+    "options": [
+      "Brazil",
+      "Cyprus",
+      "São Tomé and Príncipe",
+      "Jordan"
+    ],
+    "countryCode": "ST",
+    "imageUrl": "ST"
+  },
+  {
+    "id": "capital-BH-9",
+    "type": "capital",
+    "question": "Where is the capital of Bahrain?",
+    "correctAnswer": "Manama",
+    "options": [],
+    "countryCode": "BH",
+    "mapCoordinates": {
+      "lat": 26.23,
+      "lng": 50.57
+    }
+  }
+]
