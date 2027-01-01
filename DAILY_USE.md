@@ -17,13 +17,8 @@ Optional: **Add to Home Screen** for quick access (PWA manifest included).
 
 ## Tips
 
-- Enable **Daily Reminders** in Settings (browser notifications).
-- Toggle **theme**, **sound**, and **haptic** feedback in Settings.
-- First visit shows the welcome screen once; use **Start My Journey** to begin.
-
-## Profile
-
-View streaks, achievements, and continent mastery on the **Profile** page (mobile: Profile tab in bottom nav).
+- Change the **theme** in Settings.
+- **Export progress** in Settings saves a backup file.
 
 ## For developers
 
