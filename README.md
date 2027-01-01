@@ -34,6 +34,10 @@ npm run test:e2e    # plays a whole quiz in a real browser
 
 How it gets online, and which key the daily questions need: [DEPLOYMENT.md](DEPLOYMENT.md).
 
+## Questions and bugs
+
+Open an [issue](https://github.com/flo-thereal/GeoDaily/issues).
+
 ## License
 
 [Apache 2.0](LICENSE)
