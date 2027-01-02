@@ -1,0 +1,132 @@
+[
+  {
+    "id": "map-BG-0",
+    "type": "map",
+    "question": "Where is Bulgaria located?",
+    "correctAnswer": "Bulgaria",
+    "options": [],
+    "countryCode": "BG",
+    "imageUrl": "BG",
+    "mapCoordinates": {
+      "lat": 42.7339,
+      "lng": 25.4858
+    }
+  },
+  {
+    "id": "flag-CG-1",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Congo",
+    "options": [
+      "Turkmenistan",
+      "Congo",
+      "El Salvador",
+      "North Korea"
+    ],
+    "countryCode": "CG",
+    "imageUrl": "CG"
+  },
+  {
+    "id": "capital-BE-2",
+    "type": "capital",
+    "question": "Where is the capital of Belgium?",
+    "correctAnswer": "Brussels",
+    "options": [],
+    "countryCode": "BE",
+    "mapCoordinates": {
+      "lat": 50.83,
+      "lng": 4.33
+    }
+  },
+  {
+    "id": "map-LU-3",
+    "type": "map",
+    "question": "Where is Luxembourg located?",
+    "correctAnswer": "Luxembourg",
+    "options": [],
+    "countryCode": "LU",
+    "imageUrl": "LU",
+    "mapCoordinates": {
+      "lat": 49.8153,
+      "lng": 6.1296
+    }
+  },
+  {
+    "id": "flag-IN-4",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "India",
+    "options": [
+      "Lebanon",
+      "Mexico",
+      "Norway",
+      "India"
+    ],
+    "countryCode": "IN",
+    "imageUrl": "IN"
+  },
+  {
+    "id": "map-PH-5",
+    "type": "map",
+    "question": "Where is Philippines located?",
+    "correctAnswer": "Philippines",
+    "options": [],
+    "countryCode": "PH",
+    "imageUrl": "PH",
+    "mapCoordinates": {
+      "lat": 12.8797,
+      "lng": 121.774
+    }
+  },
+  {
+    "id": "capital-EG-6",
+    "type": "capital",
+    "question": "Where is the capital of Egypt?",
+    "correctAnswer": "Cairo",
+    "options": [],
+    "countryCode": "EG",
+    "mapCoordinates": {
+      "lat": 30.05,
+      "lng": 31.25
+    }
+  },
+  {
+    "id": "map-PL-7",
+    "type": "map",
+    "question": "Where is Poland located?",
+    "correctAnswer": "Poland",
+    "options": [],
+    "countryCode": "PL",
+    "imageUrl": "PL",
+    "mapCoordinates": {
+      "lat": 51.9194,
+      "lng": 19.1451
+    }
+  },
+  {
+    "id": "flag-TM-8",
+    "type": "flag",
+    "question": "Which country's flag is this?",
+    "correctAnswer": "Turkmenistan",
+    "options": [
+      "Turkmenistan",
+      "Poland",
+      "Hungary",
+      "Tonga"
+    ],
+    "countryCode": "TM",
+    "imageUrl": "TM"
+  },
+  {
+    "id": "capital-MM-9",
+    "type": "capital",
+    "question": "Where is the capital of Myanmar?",
+    "correctAnswer": "Naypyidaw",
+    "options": [],
+    "countryCode": "MM",
+    "mapCoordinates": {
+      "lat": 19.76,
+      "lng": 96.07
+    }
+  }
+]
